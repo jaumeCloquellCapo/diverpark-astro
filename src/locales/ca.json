@@ -117,7 +117,7 @@
     "home": {
       "meta": {
         "title": "Castells inflables i tor mecànic a Mallorca | Lloguer | Diverpark",
-        "description": "Lloguer de castells inflables i tor mecànic a Mallorca per a festes, comunions i esdeveniments. Castells inflables, tor mecànic, festes infantils i d'ajuntament. Més de 15 anys d'experiència. Reserva a Palma i a tota l'illa!",
+        "description": "Lloguer de castells inflables a Mallorca des de 90 €, amb muntatge inclòs. Toro mecànic, festes d'aigua i animacions per a comunions i aniversaris.",
         "keywords": "tor mecànic mallorca, lloguer tor mecànic, castells inflables mallorca, castells inflables festes, festes d'espuma mallorca, comunions mallorca, festes d'ajuntament mallorca, lloguer castells inflables comunions, festes infantils mallorca, castells inflables palma"
       }
     },
@@ -403,7 +403,7 @@
       "q2": "Els castells inclouen assegurança?",
       "a2": "Sí. Tots els nostres castells compten amb assegurança de responsabilitat civil i compleixen la normativa de seguretat (UNE14960).",
       "q3": "Quant costa llogar un castell inflable?",
-      "a3": "El preu depèn del model, la durada i la ubicació. Sol·licita pressupost sense compromís per WhatsApp o mitjançant el formulari de contacte.",
+      "a3": "Llogar un castell inflable a Mallorca costa des de 90 €, amb muntatge i desmuntatge inclosos. El preu final depèn del model, la durada i la ubicació. Demana pressupost sense compromís per WhatsApp o mitjançant el formulari de contacte.",
       "q4": "Oferiu animacions i festes d'aigua?",
       "a4": "Sí. A més de castells inflables oferim festes d'espuma, toro mecànic, animacions infantils (mags, pallassos) i comunions completes.",
       "q5": "Com reservo?",
@@ -529,5 +529,16 @@
     "notFoundMessage": "Ho sentim, la pàgina que cerques no existeix.",
     "general": "Alguna cosa ha anat malament",
     "goHome": "Tornar a l'inici"
+  },
+  "castleFacts": {
+    "title": "Preu i condicions",
+    "priceLabel": "Preu",
+    "price": "Castells inflables des de 90 €. El preu final depèn del model, la durada i la ubicació.",
+    "areaLabel": "Zones",
+    "area": "Tota Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca i qualsevol altre municipi.",
+    "includesLabel": "Què inclou",
+    "includes": "Muntatge i desmuntatge.",
+    "safetyLabel": "Seguretat",
+    "safety": "Assegurança de responsabilitat civil i normativa UNE14960."
   }
 }

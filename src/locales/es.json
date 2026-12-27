@@ -117,7 +117,7 @@
     "home": {
       "meta": {
         "title": "Castillos hinchables y toro mecánico en Mallorca | Alquiler | Diverpark",
-        "description": "Alquiler de castillos hinchables y toro mecánico en Mallorca para fiestas, comuniones y eventos. Castillos hinchables, toro mecánico, fiestas infantiles y de ayuntamiento. Más de 15 años de experiencia. ¡Reserva en Palma y toda la isla!",
+        "description": "Alquiler de castillos hinchables en Mallorca desde 90 €, con montaje incluido. Toro mecánico, fiestas de agua y animaciones para comuniones y cumpleaños.",
         "keywords": "toro mecánico mallorca, alquiler toro mecánico, castillos hinchables mallorca, castillos hinchables fiestas, fiestas de espuma mallorca, comuniones mallorca, fiestas de ayuntamiento mallorca, alquiler castillos hinchables comuniones, fiestas infantiles mallorca, castillos hinchables palma"
       }
     },
@@ -403,7 +403,7 @@
       "q2": "¿Los castillos incluyen seguro?",
       "a2": "Sí. Todos nuestros castillos cuentan con seguro de responsabilidad civil y cumplen la normativa de seguridad (UNE14960).",
       "q3": "¿Cuánto cuesta alquilar un castillo hinchable?",
-      "a3": "El precio depende del modelo, la duración y la ubicación. Solicita presupuesto sin compromiso por WhatsApp o mediante el formulario de contacto.",
+      "a3": "Alquilar un castillo hinchable en Mallorca cuesta desde 90 €, con montaje y desmontaje incluidos. El precio final depende del modelo, la duración y la ubicación. Solicita presupuesto sin compromiso por WhatsApp o mediante el formulario de contacto.",
       "q4": "¿Ofrecéis animaciones y fiestas de agua?",
       "a4": "Sí. Además de castillos hinchables ofrecemos fiestas de espuma, toro mecánico, animaciones infantiles (magos, payasos) y comuniones completas.",
       "q5": "¿Cómo reservo?",
@@ -518,5 +518,16 @@
     "notFoundMessage": "Lo sentimos, la página que buscas no existe.",
     "general": "Algo salió mal",
     "goHome": "Volver al inicio"
+  },
+  "castleFacts": {
+    "title": "Precio y condiciones",
+    "priceLabel": "Precio",
+    "price": "Castillos hinchables desde 90 €. El precio final depende del modelo, la duración y la ubicación.",
+    "areaLabel": "Zonas",
+    "area": "Toda Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca y cualquier otro municipio.",
+    "includesLabel": "Qué incluye",
+    "includes": "Montaje y desmontaje.",
+    "safetyLabel": "Seguridad",
+    "safety": "Seguro de responsabilidad civil y normativa UNE14960."
   }
 }

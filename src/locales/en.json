@@ -117,7 +117,7 @@
     "home": {
       "meta": {
         "title": "Bouncy Castles and Mechanical Bull in Mallorca | Rental | Diverpark",
-        "description": "Bouncy castle and mechanical bull rental in Mallorca for parties, communions and events. Inflatable castles, mechanical bull, kids parties and town hall parties. Over 15 years of experience. Book in Palma and across the island!",
+        "description": "Bouncy castle hire in Mallorca from €90, setup included. Mechanical bull, water parties and entertainers for communions and birthdays.",
         "keywords": "mechanical bull mallorca, mechanical bull rental mallorca, bouncy castle rental mallorca, inflatable castles mallorca, kids parties mallorca, foam party mallorca, communions mallorca, town hall parties mallorca, bouncy castles palma"
       }
     },
@@ -403,7 +403,7 @@
       "q2": "Do the castles include insurance?",
       "a2": "Yes. All our castles have liability insurance and comply with safety standards (UNE14960).",
       "q3": "How much does it cost to hire a bouncy castle?",
-      "a3": "The price depends on the model, duration and location. Request a no-obligation quote via WhatsApp or the contact form.",
+      "a3": "Hiring a bouncy castle in Mallorca costs from €90, including setup and takedown. The final price depends on the model, duration and location. Ask for a no-obligation quote via WhatsApp or the contact form.",
       "q4": "Do you offer entertainment and water parties?",
       "a4": "Yes. As well as bouncy castles we offer foam parties, mechanical bull, children's entertainment (magicians, clowns) and full communions.",
       "q5": "How do I book?",
@@ -529,5 +529,16 @@
     "notFoundMessage": "Sorry, the page you are looking for does not exist.",
     "general": "Something went wrong",
     "goHome": "Go back home"
+  },
+  "castleFacts": {
+    "title": "Price and what you get",
+    "priceLabel": "Price",
+    "price": "Bouncy castles from €90. The final price depends on the model, duration and location.",
+    "areaLabel": "Areas",
+    "area": "All of Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca and every other town.",
+    "includesLabel": "What's included",
+    "includes": "Setup and takedown.",
+    "safetyLabel": "Safety",
+    "safety": "Liability insurance and compliance with the UNE14960 standard."
   }
 }

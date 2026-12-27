@@ -1,0 +1,26 @@
+---
+import { t } from '../utils/i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const facts = ['price', 'area', 'includes', 'safety'];
+---
+
+<section class="py-16 border-t border-gray-100">
+  <div class="container mx-auto px-4">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-8 text-center font-display">{t(locale, 'castleFacts.title')}</h2>
+      <dl class="grid sm:grid-cols-2 gap-6">
+        {facts.map((fact) => (
+          <div class="rounded-2xl border border-gray-200 bg-white p-6">
+            <dt class="font-bold text-orange-600 mb-2">{t(locale, `castleFacts.${fact}Label`)}</dt>
+            <dd class="text-lg text-gray-700 leading-relaxed">{t(locale, `castleFacts.${fact}`)}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </div>
+</section>
