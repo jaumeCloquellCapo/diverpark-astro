@@ -3,10 +3,10 @@ import { t } from '../utils/i18n';
 
 interface Props {
   locale: string;
+  facts?: ('price' | 'area' | 'includes' | 'safety')[];
 }
 
-const { locale } = Astro.props;
-const facts = ['price', 'area', 'includes', 'safety'];
+const { locale, facts = ['price', 'area', 'includes', 'safety'] } = Astro.props;
 ---
 
 <section class="py-16 border-t border-gray-100">
