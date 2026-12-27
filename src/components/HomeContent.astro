@@ -1,6 +1,6 @@
 ---
 import ResponsiveImage from './ResponsiveImage.astro';
-import { t, switchLocalePath } from '../utils/i18n';
+import { t, switchLocalePath, whatsappLink } from '../utils/i18n';
 
 interface Props {
   locale: string;
@@ -10,7 +10,7 @@ interface Props {
 const { locale, basePath } = Astro.props;
 
 const whatsappMessage = (serviceName: string) =>
-  `https://wa.me/34625458704?text=${encodeURIComponent(`Hola! Estoy interesado en: ${serviceName}`)}`;
+  whatsappLink(locale, 'service', serviceName);
 
 const servicesList = [
   { to: '/castillos-pequenos', icon: '🎈', titleKey: 'home.services.smallCastles.title', descKey: 'home.services.smallCastles.description', image: '/images/castillos-pequenos/castillo-hinchable-pequeno-spider-1-10.jpg' },
@@ -204,7 +204,7 @@ const safetyDescriptionHtml = t(locale, 'home.safety.description').replace(/\*\*
             <details class="group">
               <summary class="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer list-none font-semibold text-gray-900 text-left">
                 <span>{t(locale, `home.faq.q${i}`)}</span>
-                <span class="shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-orange-100 text-orange-600 group-open:rotate-180 transition-transform">▼</span>
+                <span class="shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-orange-100 text-orange-700 group-open:rotate-180 transition-transform">▼</span>
               </summary>
               <div class="px-6 pb-4 pt-0">
                 <p class="text-gray-600 leading-relaxed">{t(locale, `home.faq.a${i}`)}</p>

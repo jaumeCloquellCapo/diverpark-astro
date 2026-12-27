@@ -1,3 +1,5 @@
+import { whatsappLink } from './i18n';
+
 /**
  * Extract castle/service name from image path (filename).
  */
@@ -168,10 +170,8 @@ export function getCastleDisplayName(castleName: string, locale = 'es'): string 
   return TRANSLATED_NAMES[locale]?.[castleName] ?? DISPLAY_NAMES[castleName] ?? castleName.charAt(0).toUpperCase() + castleName.slice(1).replace(/-/g, ' ');
 }
 
-export function getWhatsAppLinkForCastle(castleName: string): string {
-  const display = getCastleDisplayName(castleName);
-  const message = encodeURIComponent(`Hola! Estoy interesado en alquilar: ${display}`);
-  return `https://wa.me/34625458704?text=${message}`;
+export function getWhatsAppLinkForCastle(castleName: string, locale = 'es'): string {
+  return whatsappLink(locale, 'castle', getCastleDisplayName(castleName, locale));
 }
 
 export interface GalleryGroup {

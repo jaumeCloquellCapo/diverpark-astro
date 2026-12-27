@@ -31,6 +31,11 @@ export function tList<T extends Record<string, string>>(locale: string, path: st
   return Array.isArray(current) ? (current as T[]) : [];
 }
 
+/** Enlace de WhatsApp con un mensaje de `whatsapp.*` en el idioma de la página. */
+export function whatsappLink(locale: string, message: 'general' | 'service' | 'castle', ...params: string[]): string {
+  return `https://wa.me/34625458704?text=${encodeURIComponent(t(locale, `whatsapp.${message}`, ...params))}`;
+}
+
 /** Base path for current locale: '' for es, '/ca' for ca, '/en' for en. */
 export function getBasePath(locale: string): string {
   return locale === 'es' ? '' : `/${locale}`;

@@ -23,7 +23,7 @@
   },
   "hero": {
     "title": "DIVERPARK",
-    "subtitle": "Alquiler de Castillos Hinchables y Toro Mecánico en Mallorca",
+    "subtitle": "Alquiler de castillos hinchables en Mallorca",
     "description": "Alquiler de Castillos Hinchables y Toro Mecánico en Mallorca | Más de 15 años de experiencia",
     "reserve": "Reservar Ahora",
     "viewServices": "Ver Servicios"
@@ -116,7 +116,7 @@
   "pages": {
     "home": {
       "meta": {
-        "title": "Castillos hinchables y toro mecánico en Mallorca | Alquiler | Diverpark",
+        "title": "Alquiler de castillos hinchables y toro mecánico en Mallorca",
         "description": "Alquiler de castillos hinchables en Mallorca con montaje incluido. Toro mecánico, fiestas de agua y animaciones para comuniones, cumpleaños y fiestas.",
         "keywords": "toro mecánico mallorca, alquiler toro mecánico, castillos hinchables mallorca, castillos hinchables fiestas, fiestas de espuma mallorca, comuniones mallorca, fiestas de ayuntamiento mallorca, alquiler castillos hinchables comuniones, fiestas infantiles mallorca, castillos hinchables palma"
       }
@@ -157,7 +157,7 @@
       },
       "meta": {
         "title": "Fiesta de Agua y Espuma en Mallorca",
-        "description": "Fiesta de agua y castillos acuáticos en Mallorca para comuniones, fiestas de ayuntamiento y fiestas infantiles. Alquiler de tatamis, catapulta de agua, cañón de espuma y castillos hinchables acuáticos."
+        "description": "Fiesta de agua y espuma en Mallorca con tatamis, catapulta, cañón de espuma y castillos acuáticos. Para comuniones, fiestas infantiles y de ayuntamiento."
       }
     },
     "animations": {
@@ -184,7 +184,7 @@
       "ctaDescription": "Escríbenos por WhatsApp y te informamos de disponibilidad, montaje y opciones según tu fiesta.",
       "meta": {
         "title": "Alquiler de Colchonetas Hinchables en Mallorca",
-        "description": "Alquiler de colchonetas hinchables en Mallorca. Colchoneta para fiestas infantiles, eventos y comuniones. Castillos hinchables. Montaje profesional y diversión segura con Diverpark.",
+        "description": "Alquiler de colchonetas hinchables en Mallorca para fiestas infantiles, eventos y comuniones. Montaje profesional y diversión segura con Diverpark.",
         "keywords": "colchoneta mallorca, colchonetas hinchables mallorca, alquiler colchoneta, colchoneta hinchable fiestas, colchoneta para fiestas infantiles, castillos hinchables mallorca, colchonetas inflables"
       }
     },
@@ -339,7 +339,7 @@
       "galleryTitle": "Castillos para Fiestas de Cumpleaños",
       "meta": {
         "title": "Fiestas de Cumpleaños Infantiles en Mallorca",
-        "description": "Alquiler de castillos hinchables para fiestas de cumpleaños de niños y niñas en Mallorca. Castillos pequeños y con tobogán para cumpleaños. Fiestas para niños y niñas pequeños y de edad media en Palma y toda la isla. Presupuesto sin compromiso."
+        "description": "Castillos hinchables para cumpleaños infantiles en Mallorca, pequeños y con tobogán. Montaje incluido en Palma y toda la isla. Presupuesto sin compromiso."
       }
     },
     "townHallParties": {
@@ -349,7 +349,7 @@
       "galleryTitle": "Fiestas Municipales",
       "meta": {
         "title": "Atracciones para Fiestas de Ayuntamiento Mallorca",
-        "description": "Castillos hinchables, toro mecánico, fiesta de agua y espuma y animación para fiestas de ayuntamiento en Mallorca. Montaje incluido y seguro de responsabilidad civil."
+        "description": "Castillos hinchables, toro mecánico, fiesta de espuma y animación para fiestas de ayuntamiento en Mallorca. Montaje incluido y seguro de los castillos."
       },
       "h1": "Atracciones para Fiestas de Ayuntamiento en Mallorca",
       "servicesTitle": "Qué podemos llevar a tu municipio",
@@ -635,5 +635,10 @@
     "includes": "Montaje y desmontaje.",
     "safetyLabel": "Seguridad",
     "safety": "Seguro de responsabilidad civil y normativa UNE14960."
+  },
+  "whatsapp": {
+    "general": "Hola! Estoy interesado en sus servicios",
+    "service": "Hola! Estoy interesado en: {0}",
+    "castle": "Hola! Estoy interesado en alquilar: {0}"
   }
 }
