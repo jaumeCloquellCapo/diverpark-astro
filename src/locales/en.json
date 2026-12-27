@@ -157,7 +157,7 @@
       },
       "meta": {
         "title": "Water and Foam Party Hire in Mallorca",
-        "description": "Water party and water castles in Mallorca for communions, town hall parties and children's parties. Rental of tatamis, water catapult, foam cannon and inflatable water castles."
+        "description": "Water and foam parties in Mallorca with tatamis, catapult, foam cannon and water castles. For communions, children's parties and town festivals."
       }
     },
     "animations": {
@@ -339,7 +339,7 @@
       "galleryTitle": "Castles for Birthday Parties",
       "meta": {
         "title": "Children's Birthday Parties in Mallorca",
-        "description": "Bouncy castle hire for boys and girls' birthday parties in Mallorca. Small castles and castles with slide for birthdays. Parties for young and middle-aged children in Palma and across the island. Free quote."
+        "description": "Bouncy castles for children's birthday parties in Mallorca, small or with a slide. Setup included in Palma and across the island. Free quote."
       }
     },
     "townHallParties": {
@@ -646,5 +646,10 @@
     "includes": "Setup and takedown.",
     "safetyLabel": "Safety",
     "safety": "Liability insurance and compliance with the UNE14960 standard."
+  },
+  "whatsapp": {
+    "general": "Hello! I'm interested in your services",
+    "service": "Hello! I'm interested in: {0}",
+    "castle": "Hello! I'd like to hire: {0}"
   }
 }

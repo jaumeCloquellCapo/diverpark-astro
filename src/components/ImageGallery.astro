@@ -47,7 +47,7 @@ const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\
             )}
           </div>
           <a
-            href={getWhatsAppLinkForCastle(group.name)}
+            href={getWhatsAppLinkForCastle(group.name, locale)}
             target="_blank"
             rel="noopener noreferrer"
             class="gallery-whatsapp-link md:hidden absolute bottom-2 right-2 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-bold py-2 px-3 rounded-xl text-xs shadow-lg hover:shadow-xl z-20 transition-all duration-300 hover:scale-105 flex items-center gap-1"
@@ -61,7 +61,7 @@ const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\
               <p class="font-bold text-xl mb-2">{getCastleDisplayName(group.name, locale)}</p>
               {group.count > 1 && <p class="text-sm mb-4">{t(locale, 'gallery.viewImages').replace('{count}', String(group.count))}</p>}
               <a
-                href={getWhatsAppLinkForCastle(group.name)}
+                href={getWhatsAppLinkForCastle(group.name, locale)}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="gallery-whatsapp-link bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 inline-flex items-center gap-2 shadow-lg hover:shadow-2xl hover:scale-105"

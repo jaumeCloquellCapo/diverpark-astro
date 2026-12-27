@@ -157,7 +157,7 @@
       },
       "meta": {
         "title": "Festa d'Aigua i Escuma a Mallorca",
-        "description": "Festa d'aigua i castells aquàtics a Mallorca per a comunions, festes d'ajuntament i festes infantils. Lloguer de tatamis, catapulta d'aigua, canó d'espuma i castells inflables aquàtics."
+        "description": "Festa d'aigua i escuma a Mallorca amb tatamis, catapulta, canó d'escuma i castells aquàtics. Per a comunions, festes infantils i d'ajuntament."
       }
     },
     "animations": {
@@ -184,7 +184,7 @@
       "ctaDescription": "Escriu-nos per WhatsApp i t'informem de disponibilitat, muntatge i opcions segons la teva festa.",
       "meta": {
         "title": "Lloguer de Matalassos Inflables a Mallorca",
-        "description": "Lloguer de matalassos inflables a Mallorca. Colchoneta per a festes infantils, esdeveniments i comunions. Castells inflables. Muntatge professional i diversió segura amb Diverpark.",
+        "description": "Lloguer de matalassos inflables a Mallorca per a festes infantils, esdeveniments i comunions. Muntatge professional i diversió segura amb Diverpark.",
         "keywords": "matalassos inflables mallorca, lloguer matalassos mallorca, colchoneta mallorca, colchoneta festes, castells inflables mallorca, matalassos hinchables"
       }
     },
@@ -339,7 +339,7 @@
       "galleryTitle": "Castells per a Festes d'Aniversari",
       "meta": {
         "title": "Festes d'Aniversari Infantils a Mallorca",
-        "description": "Lloguer de castells inflables per a festes d'aniversari de nens i nenes a Mallorca. Castells petits i amb tobogan per a aniversaris. Festes per a nens i nenes petits i d'edat mitjana a Palma i tota l'illa. Pressupost sense compromís."
+        "description": "Castells inflables per a aniversaris infantils a Mallorca, petits i amb tobogan. Muntatge inclòs a Palma i tota l'illa. Pressupost sense compromís."
       }
     },
     "townHallParties": {
@@ -349,7 +349,7 @@
       "galleryTitle": "Festes Municipals",
       "meta": {
         "title": "Atraccions per a Festes d'Ajuntament Mallorca",
-        "description": "Castells inflables, toro mecànic, festa d'aigua i escuma i animació per a festes d'ajuntament a Mallorca. Muntatge inclòs i assegurança de responsabilitat civil."
+        "description": "Castells inflables, toro mecànic, festa d'escuma i animació per a festes d'ajuntament a Mallorca. Muntatge inclòs i assegurança dels castells."
       },
       "h1": "Atraccions per a Festes d'Ajuntament a Mallorca",
       "servicesTitle": "Què podem dur al teu municipi",
@@ -646,5 +646,10 @@
     "includes": "Muntatge i desmuntatge.",
     "safetyLabel": "Seguretat",
     "safety": "Assegurança de responsabilitat civil i normativa UNE14960."
+  },
+  "whatsapp": {
+    "general": "Hola! M'interessen els vostres serveis",
+    "service": "Hola! M'interessa: {0}",
+    "castle": "Hola! M'agradaria llogar: {0}"
   }
 }
