@@ -117,7 +117,7 @@
     "home": {
       "meta": {
         "title": "Castells inflables i tor mecànic a Mallorca | Lloguer | Diverpark",
-        "description": "Lloguer de castells inflables i tor mecànic a Mallorca per a festes, comunions i esdeveniments. Castells inflables, tor mecànic, festes infantils i d'ajuntament. Més de 15 anys d'experiència. Reserva a Palma i a tota l'illa!",
+        "description": "Lloguer de castells inflables a Mallorca amb muntatge inclòs. Toro mecànic, festes d'aigua i animacions per a comunions, aniversaris i festes.",
         "keywords": "tor mecànic mallorca, lloguer tor mecànic, castells inflables mallorca, castells inflables festes, festes d'espuma mallorca, comunions mallorca, festes d'ajuntament mallorca, lloguer castells inflables comunions, festes infantils mallorca, castells inflables palma"
       }
     },
@@ -219,7 +219,43 @@
       "meta": {
         "title": "Lloguer de Castells Aquàtics a Mallorca",
         "description": "Lloguer de castells inflables aquàtics a Mallorca per a festes d'estiu, comunions i esdeveniments a l'aire lliure."
-      }
+      },
+      "sections": [
+        {
+          "title": "Castells amb aigua per a l'estiu",
+          "text": "Són inflables pensats per usar-se amb aigua, ideals per a festes a l'aire lliure quan fa calor: aniversaris d'estiu, comunions, festes d'ajuntament i celebracions en finques o jardins."
+        },
+        {
+          "title": "Castell aquàtic, catapulta i tatamis",
+          "text": "Tenim diferents models: castells aquàtics, catapulta d'aigua i castells amb tatamis. Si en vols més, pots afegir-hi un canó d'escuma i muntar una festa d'aigua completa."
+        },
+        {
+          "title": "Què necessitam al lloc",
+          "text": "Fa falta una zona plana a l'aire lliure, una presa d'aigua i una presa de corrent properes. Nosaltres ens encarregam del muntatge i del desmuntatge. Envia'ns una foto de l'espai i et deim quin model hi cap."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quant costa llogar un castell inflable aquàtic?",
+          "a": "Depèn del model, la durada i la ubicació. Demana'ns pressupost per WhatsApp amb la data i el municipi; no té compromís."
+        },
+        {
+          "q": "Què fa falta per instal·lar-lo?",
+          "a": "Una superfície plana a l'aire lliure, aigua i electricitat a prop. El muntatge i el desmuntatge estan inclosos."
+        },
+        {
+          "q": "Els castells aquàtics tenen assegurança?",
+          "a": "Sí. Tots els nostres castells compten amb assegurança de responsabilitat civil i compleixen la normativa de seguretat UNE14960."
+        },
+        {
+          "q": "Quina diferència hi ha amb una festa d'aigua?",
+          "a": "El castell aquàtic és un inflable amb aigua. La festa d'aigua combina diverses atraccions, com tatamis, catapulta, canó d'escuma i castells aquàtics."
+        },
+        {
+          "q": "A quines zones treballau?",
+          "a": "A tota Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca, Muro i qualsevol altre municipi."
+        }
+      ]
     },
     "slideCastles": {
       "title": "Castells Inflables amb Tobogan",
@@ -248,7 +284,43 @@
       "meta": {
         "title": "Lloguer de Toro Mecànic a Mallorca",
         "description": "Lloguer de toro mecànic a Mallorca al millor preu. Diversió assegurada per a festes, comunions i esdeveniments. Reserva ara el teu toro mecànic!"
-      }
+      },
+      "sections": [
+        {
+          "title": "Un repte per a tot tipus de festes",
+          "text": "El toro mecànic anima tant els que hi pugen com els que miren. El llogam a Mallorca per a noces, comiats, comunions, festes d'ajuntament i tot tipus de celebracions."
+        },
+        {
+          "title": "Toro mecànic o taula de surf",
+          "text": "A més del toro tenim una taula de surf mecànica, amb la mateixa idea: mantenir l'equilibri el màxim de temps possible. Pots veure les dues a la galeria i demanar-nos quina encaixa millor al teu esdeveniment."
+        },
+        {
+          "title": "Què necessitam al lloc",
+          "text": "Ens desplaçam a tota l'illa i ens encarregam del muntatge i del desmuntatge. Fa falta una superfície plana i una presa de corrent propera. Envia'ns una foto del lloc i et confirmam si hi ha prou espai."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quant costa llogar un toro mecànic a Mallorca?",
+          "a": "Depèn de la durada de l'esdeveniment i del municipi. Digue'ns la data, el lloc i les hores i t'enviam un pressupost sense compromís."
+        },
+        {
+          "q": "El muntatge està inclòs?",
+          "a": "Sí. El muntatge i el desmuntatge estan inclosos en el servei."
+        },
+        {
+          "q": "A quines zones de Mallorca duis el toro mecànic?",
+          "a": "A tota l'illa: Palma, Calvià, Llucmajor, Manacor, Inca, Muro i qualsevol altre municipi."
+        },
+        {
+          "q": "Es pot llogar per a unes noces o un comiat?",
+          "a": "Sí. És una de les atraccions que oferim per a noces i comiats, a més de comunions i festes d'ajuntament."
+        },
+        {
+          "q": "Es pot combinar amb castells inflables?",
+          "a": "Sí. Pots reservar el toro mecànic juntament amb castells inflables, festa d'aigua o animació infantil per al mateix esdeveniment."
+        }
+      ]
     },
     "communions": {
       "title": "Comunions a Mallorca",
@@ -272,13 +344,47 @@
     },
     "townHallParties": {
       "title": "Festes d'Ajuntament",
-      "subtitle": "Servei professional per a festes municipals",
-      "intro": "A DiverPark oferim servei professional per a festes d'ajuntament a Mallorca. Castells inflables grans, festes d'aigua i animacions per a festes municipals.",
+      "subtitle": "Inflables, toro mecànic, aigua i animació per a festes patronals i municipals",
+      "intro": "Preparam festes d'ajuntament a tota Mallorca. Duim castells inflables grans, toro mecànic, festa d'aigua i escuma, i animació infantil perquè hi hagi alguna cosa per a cada edat.",
       "galleryTitle": "Festes Municipals",
       "meta": {
-        "title": "Festes d'Ajuntament a Mallorca | Castells Inflables",
-        "description": "Servei professional per a festes d'ajuntament a Mallorca. Castells inflables grans i animacions."
-      }
+        "title": "Atraccions per a Festes d'Ajuntament Mallorca",
+        "description": "Castells inflables, toro mecànic, festa d'aigua i escuma i animació per a festes d'ajuntament a Mallorca. Muntatge inclòs i assegurança de responsabilitat civil."
+      },
+      "h1": "Atraccions per a Festes d'Ajuntament a Mallorca",
+      "servicesTitle": "Què podem dur al teu municipi",
+      "sections": [
+        {
+          "title": "Un sol proveïdor per a tota la jornada",
+          "text": "Pots combinar diverses atraccions el mateix dia: inflables per als petits, toro mecànic per a joves i adults, i festa d'escuma per refrescar l'horabaixa. Nosaltres coordinam el muntatge i el desmuntatge."
+        },
+        {
+          "title": "Seguretat per a esdeveniments públics",
+          "text": "Tots els nostres castells compten amb assegurança de responsabilitat civil, passen revisions i compleixen la normativa UNE14960."
+        },
+        {
+          "title": "Què necessitam per preparar el pressupost",
+          "text": "La data, l'horari, el lloc (plaça, poliesportiu, parc…) i una idea del públic que esperau. També si hi ha presa de corrent i, per a les atraccions d'aigua, presa d'aigua."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Treballau a tots els municipis de Mallorca?",
+          "a": "Sí. Ens desplaçam a tota l'illa: Palma, Calvià, Llucmajor, Manacor, Inca, Muro i qualsevol altre municipi."
+        },
+        {
+          "q": "Els castells tenen assegurança?",
+          "a": "Sí. Tots compten amb assegurança de responsabilitat civil i compleixen la normativa UNE14960."
+        },
+        {
+          "q": "Es poden contractar diverses atraccions alhora?",
+          "a": "Sí. Podem preparar un pressupost únic amb castells, toro mecànic, festa d'aigua i animació."
+        },
+        {
+          "q": "El muntatge està inclòs?",
+          "a": "Sí, el muntatge i el desmuntatge estan inclosos."
+        }
+      ]
     },
     "about": {
       "title": "Sobre Nosaltres",
@@ -361,11 +467,11 @@
       "description": "Oferim {0} per a tot tipus d'esdeveniments: {1} i celebracions especials. També disposem de {2} i animacions infantils per fer el teu esdeveniment inoblidable.",
       "smallCastles": {
         "title": "Castells Petits",
-        "description": "{0} perfectes per a {1} a Mallorca. Els més petits de la casa gaudiran a les seves aigües als nostres castells pensats especialment per a ells."
+        "description": "Per a aniversaris i comunions amb els més petits, també en espais reduïts. Tria entre Spider, Bob Esponja, Hello Kitty, Safari Park i més."
       },
       "largeCastles": {
         "title": "Castells Gegants",
-        "description": "{0} ideals per a {1} a Mallorca. Més sempre és més quan es tracta de gaudir."
+        "description": "Més capacitat per a festes d'ajuntament, comunions i grans esdeveniments: vaixell, avió, drac, castell romà i d'altres."
       },
       "waterCastles": {
         "title": "Castells Aquàtics",
@@ -373,7 +479,7 @@
       },
       "slideCastles": {
         "title": "Castells amb Tobogan",
-        "description": "{0} per a {1} a Mallorca. La mida perfecta de la diversió."
+        "description": "Botar i lliscar al mateix inflable. Models de robot, granja, ona, drac, Fórmula 1 i fantasia."
       },
       "waterParty": {
         "title": "Festa d'Aigua i Castells Aquàtics",
@@ -381,19 +487,19 @@
       },
       "mechanicalBull": {
         "title": "Toro Mecànic",
-        "description": "{0} per a {1}. Diversió i adrenalina garantides per a totes les edats."
+        "description": "Qui aguanta més? Toro mecànic i taula de surf per a noces, comiats, comunions i festes de poble."
       },
       "animations": {
         "title": "Animacions",
-        "description": "{0} per a {1}. Mags professionals i espectacles d'entreteniment."
+        "description": "Mags, pallassos, pintacares i espectacles infantils perquè ningú s'avorreixi a la teva festa."
       },
       "communions": {
         "title": "Comunions",
-        "description": "Lloguer de castells inflables per a comunions a Mallorca. Festes d'espuma i animacions per fer que la comunió del teu fill sigui inoblidable."
+        "description": "Reuneix en un sol dia castells inflables, festa d'aigua i animació per a la comunió del teu fill o filla."
       },
       "townHallParties": {
         "title": "Festes d'Ajuntament",
-        "description": "Castells inflables per a festes d'ajuntament a Mallorca. Servei professional per a festes municipals amb castells gegants i festes d'espuma."
+        "description": "Castells grans, toro mecànic, festa d'aigua i escuma, i animació per a festes patronals i municipals a tota l'illa."
       }
     },
     "faq": {
@@ -529,5 +635,16 @@
     "notFoundMessage": "Ho sentim, la pàgina que cerques no existeix.",
     "general": "Alguna cosa ha anat malament",
     "goHome": "Tornar a l'inici"
+  },
+  "castleFacts": {
+    "title": "Pressupost i condicions",
+    "priceLabel": "Pressupost",
+    "price": "El preu depèn del servei, la durada i la ubicació. Demana pressupost sense compromís per WhatsApp.",
+    "areaLabel": "Zones",
+    "area": "Tota Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca i qualsevol altre municipi.",
+    "includesLabel": "Què inclou",
+    "includes": "Muntatge i desmuntatge.",
+    "safetyLabel": "Seguretat",
+    "safety": "Assegurança de responsabilitat civil i normativa UNE14960."
   }
 }

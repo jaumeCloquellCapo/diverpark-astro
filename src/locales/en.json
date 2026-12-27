@@ -117,7 +117,7 @@
     "home": {
       "meta": {
         "title": "Bouncy Castles and Mechanical Bull in Mallorca | Rental | Diverpark",
-        "description": "Bouncy castle and mechanical bull rental in Mallorca for parties, communions and events. Inflatable castles, mechanical bull, kids parties and town hall parties. Over 15 years of experience. Book in Palma and across the island!",
+        "description": "Bouncy castle hire in Mallorca with setup included. Mechanical bull, water parties and entertainers for communions, birthdays and events.",
         "keywords": "mechanical bull mallorca, mechanical bull rental mallorca, bouncy castle rental mallorca, inflatable castles mallorca, kids parties mallorca, foam party mallorca, communions mallorca, town hall parties mallorca, bouncy castles palma"
       }
     },
@@ -219,7 +219,43 @@
       "meta": {
         "title": "Water Bouncy Castle Hire in Mallorca",
         "description": "Water bouncy castle rental in Mallorca for summer parties, communions and outdoor events."
-      }
+      },
+      "sections": [
+        {
+          "title": "Water castles for the summer",
+          "text": "These inflatables are designed to be used with water, ideal for outdoor parties in the heat: summer birthdays, communions, town festivals and celebrations in villas or gardens."
+        },
+        {
+          "title": "Water castle, catapult and tatamis",
+          "text": "We have several models: water castles, a water catapult and castles with tatamis. For even more fun, add a foam cannon and turn it into a full water party."
+        },
+        {
+          "title": "What we need at the venue",
+          "text": "We need level outdoor ground with a water tap and a power socket nearby. We take care of setup and takedown. Send us a photo of the space and we will tell you which model fits."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does it cost to hire a water bouncy castle?",
+          "a": "It depends on the model, duration and location. Ask us for a quote on WhatsApp with the date and town; there is no obligation."
+        },
+        {
+          "q": "What is needed to set it up?",
+          "a": "Level outdoor ground, with water and electricity nearby. Setup and takedown are included."
+        },
+        {
+          "q": "Are the water castles insured?",
+          "a": "Yes. All our castles have liability insurance and comply with the UNE14960 safety standard."
+        },
+        {
+          "q": "How is it different from a water party?",
+          "a": "A water castle is a single inflatable with water. A water party combines several attractions, such as tatamis, a catapult, a foam cannon and water castles."
+        },
+        {
+          "q": "Which areas do you cover?",
+          "a": "All of Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca, Muro and every other town."
+        }
+      ]
     },
     "slideCastles": {
       "title": "Bouncy Castles with Slide",
@@ -248,7 +284,43 @@
       "meta": {
         "title": "Mechanical Bull Hire in Mallorca",
         "description": "Mechanical bull rental in Mallorca for communions, town hall parties, celebrations and events. Fun and adrenaline guaranteed."
-      }
+      },
+      "sections": [
+        {
+          "title": "A challenge for any party",
+          "text": "The mechanical bull is as much fun to watch as it is to ride. We hire it out in Mallorca for weddings, stag and hen parties, communions, town festivals and all kinds of celebrations."
+        },
+        {
+          "title": "Mechanical bull or surfboard",
+          "text": "As well as the bull we have a mechanical surfboard with the same goal: keep your balance for as long as you can. See both in the gallery and ask us which one suits your event best."
+        },
+        {
+          "title": "What we need at the venue",
+          "text": "We travel across the island and take care of setup and takedown. We need level ground and a power socket nearby. Send us a photo of the venue and we will confirm whether there is enough space."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does it cost to hire a mechanical bull in Mallorca?",
+          "a": "It depends on the length of the event and the town. Tell us the date, place and hours and we will send you a no-obligation quote."
+        },
+        {
+          "q": "Is setup included?",
+          "a": "Yes. Setup and takedown are included in the service."
+        },
+        {
+          "q": "Which parts of Mallorca do you cover?",
+          "a": "The whole island: Palma, Calvià, Llucmajor, Manacor, Inca, Muro and every other town."
+        },
+        {
+          "q": "Can I hire it for a wedding or a stag or hen party?",
+          "a": "Yes. We offer it for weddings and stag and hen parties, as well as communions and town festivals."
+        },
+        {
+          "q": "Can I combine it with bouncy castles?",
+          "a": "Yes. You can book the mechanical bull together with bouncy castles, a water party or children's entertainers for the same event."
+        }
+      ]
     },
     "communions": {
       "title": "Communions in Mallorca",
@@ -272,13 +344,47 @@
     },
     "townHallParties": {
       "title": "Town Hall Parties",
-      "subtitle": "Professional service for municipal parties",
-      "intro": "At DiverPark we offer professional service for town hall parties in Mallorca. Large bouncy castles, water parties and entertainment for municipal parties.",
+      "subtitle": "Inflatables, mechanical bull, water and entertainers for local festivals",
+      "intro": "We help set up town festivals all over Mallorca. We bring large bouncy castles, a mechanical bull, water and foam parties and children's entertainers, so there is something for every age.",
       "galleryTitle": "Municipal Parties",
       "meta": {
-        "title": "Town Hall Parties in Mallorca | Bouncy Castles",
-        "description": "Professional service for town hall parties in Mallorca. Large bouncy castles and entertainment."
-      }
+        "title": "Town Festival Attractions in Mallorca",
+        "description": "Bouncy castles, mechanical bull, water and foam parties and entertainers for town festivals in Mallorca. Setup included and liability insurance."
+      },
+      "h1": "Attractions for Town Festivals in Mallorca",
+      "servicesTitle": "What we can bring to your town",
+      "sections": [
+        {
+          "title": "One supplier for the whole day",
+          "text": "You can combine several attractions on the same day: inflatables for the little ones, a mechanical bull for teenagers and adults, and a foam party to cool down the afternoon. We coordinate setup and takedown."
+        },
+        {
+          "title": "Safety for public events",
+          "text": "All our castles have liability insurance, are inspected and comply with the UNE14960 standard."
+        },
+        {
+          "title": "What we need to prepare your quote",
+          "text": "The date, the hours, the place (square, sports centre, park…) and an idea of the audience you expect. Also whether there is a power supply and, for water attractions, a water supply."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you work in every town in Mallorca?",
+          "a": "Yes. We travel across the whole island: Palma, Calvià, Llucmajor, Manacor, Inca, Muro and every other town."
+        },
+        {
+          "q": "Are the castles insured?",
+          "a": "Yes. They all have liability insurance and comply with the UNE14960 standard."
+        },
+        {
+          "q": "Can we book several attractions at once?",
+          "a": "Yes. We can prepare a single quote with castles, mechanical bull, water party and entertainers."
+        },
+        {
+          "q": "Is setup included?",
+          "a": "Yes, setup and takedown are included."
+        }
+      ]
     },
     "about": {
       "title": "About Us",
@@ -361,11 +467,11 @@
       "description": "We offer {0} for all types of events: {1} and special celebrations. We also have {2} and children's entertainment to make your event unforgettable.",
       "smallCastles": {
         "title": "Small Bouncy Castles",
-        "description": "{0} perfect for {1} in Mallorca. The little ones will enjoy themselves in our castles designed especially for them."
+        "description": "For birthdays and communions with little ones, even in smaller spaces. Choose from Spider, SpongeBob, Hello Kitty, Safari Park and more."
       },
       "largeCastles": {
         "title": "Large Bouncy Castles",
-        "description": "{0} ideal for {1} in Mallorca. More is always more when it comes to having fun."
+        "description": "More capacity for town festivals, communions and big events: ship, aeroplane, dragon, Roman castle and others."
       },
       "waterCastles": {
         "title": "Water Bouncy Castles",
@@ -373,7 +479,7 @@
       },
       "slideCastles": {
         "title": "Bouncy Castles with Slide",
-        "description": "{0} for {1} in Mallorca. The perfect size of fun."
+        "description": "Bounce and slide on the same inflatable. Robot, farm, wave, dragon, Formula 1 and fantasy designs."
       },
       "waterParty": {
         "title": "Water Party and Water Castles",
@@ -381,19 +487,19 @@
       },
       "mechanicalBull": {
         "title": "Mechanical Bull",
-        "description": "{0} for {1}. Fun and adrenaline guaranteed for all ages."
+        "description": "Who can hold on longest? Mechanical bull and surfboard for weddings, stag and hen parties, communions and town festivals."
       },
       "animations": {
         "title": "Animations",
-        "description": "{0} for {1}. Professional magicians and entertainment shows."
+        "description": "Magicians, clowns, face painting and children's shows so nobody gets bored at your party."
       },
       "communions": {
         "title": "Communions",
-        "description": "Bouncy castle rental for communions in Mallorca. Foam parties and entertainment to make your child's communion unforgettable."
+        "description": "Bring bouncy castles, a water party and entertainers together in one day for your child's communion."
       },
       "townHallParties": {
         "title": "Town Hall Parties",
-        "description": "Bouncy castles for town hall parties in Mallorca. Professional service for municipal parties with large castles and foam parties."
+        "description": "Large castles, mechanical bull, water and foam parties and entertainers for town festivals across the island."
       }
     },
     "faq": {
@@ -529,5 +635,16 @@
     "notFoundMessage": "Sorry, the page you are looking for does not exist.",
     "general": "Something went wrong",
     "goHome": "Go back home"
+  },
+  "castleFacts": {
+    "title": "Quote and what you get",
+    "priceLabel": "Quote",
+    "price": "The price depends on the service, duration and location. Ask for a no-obligation quote on WhatsApp.",
+    "areaLabel": "Areas",
+    "area": "All of Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca and every other town.",
+    "includesLabel": "What's included",
+    "includes": "Setup and takedown.",
+    "safetyLabel": "Safety",
+    "safety": "Liability insurance and compliance with the UNE14960 standard."
   }
 }

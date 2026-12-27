@@ -24,6 +24,13 @@ export function t(locale: string, path: string, ...params: string[]): string {
   return out;
 }
 
+/** Lista de textos traducidos (p. ej. secciones o preguntas frecuentes de una página). Vacía si no existe. */
+export function tList<T extends Record<string, string>>(locale: string, path: string): T[] {
+  let current: unknown = messages[locale] ?? messages.es;
+  for (const key of path.split('.')) current = (current as Record<string, unknown> | undefined)?.[key];
+  return Array.isArray(current) ? (current as T[]) : [];
+}
+
 /** Base path for current locale: '' for es, '/ca' for ca, '/en' for en. */
 export function getBasePath(locale: string): string {
   return locale === 'es' ? '' : `/${locale}`;

@@ -13,12 +13,13 @@ const whatsappMessage = (serviceName: string) =>
   `https://wa.me/34625458704?text=${encodeURIComponent(`Hola! Estoy interesado en: ${serviceName}`)}`;
 
 const servicesList = [
-  { to: '/castillos-pequenos', icon: '🎈', titleKey: 'home.services.smallCastles.title', descKey: 'home.services.smallCastles.description', descParams: ['about.rental', 'about.events'], image: '/images/castillos-pequenos/castillo-hinchable-pequeno-spider-1-10.jpg' },
-  { to: '/castillos-grandes', icon: '🏰', titleKey: 'home.services.largeCastles.title', descKey: 'home.services.largeCastles.description', descParams: ['about.rental', 'about.events'], image: '/images/castillos-grandes/castillo-hinchable-grande-dragonkan-11.jpg' },
-  { to: '/castillos-acuaticos', icon: '🌊', titleKey: 'services.waterCastles.title', descKey: 'pages.waterCastles.intro', descParams: [], image: '/images/castillos-acuaticos/castillo-hinchable-acuatico-castillo-agua-1.jpg' },
-  { to: '/castillos-tobogan', icon: '🎢', titleKey: 'home.services.slideCastles.title', descKey: 'home.services.slideCastles.description', descParams: ['about.rental', 'about.events'], image: '/images/castillos-tobogan/castillo-hinchable-tobogan-robot-8.jpg' },
-  { to: '/toro-mecanico', icon: '🐂', titleKey: 'home.services.mechanicalBull.title', descKey: 'home.services.mechanicalBull.description', descParams: ['about.rental', 'about.events'], image: '/images/toro-mecanico/toro-mecanico_toro-mecanico5.jpg' },
-  { to: '/animaciones', icon: '🎭', titleKey: 'home.services.animations.title', descKey: 'home.services.animations.description', descParams: ['nav.animations', 'about.events'], image: '/images/animaciones/animacion-infantil-anmadoras-1.jpg' },
+  { to: '/castillos-pequenos', icon: '🎈', titleKey: 'home.services.smallCastles.title', descKey: 'home.services.smallCastles.description', image: '/images/castillos-pequenos/castillo-hinchable-pequeno-spider-1-10.jpg' },
+  { to: '/castillos-grandes', icon: '🏰', titleKey: 'home.services.largeCastles.title', descKey: 'home.services.largeCastles.description', image: '/images/castillos-grandes/castillo-hinchable-grande-dragonkan-11.jpg' },
+  { to: '/castillos-acuaticos', icon: '🌊', titleKey: 'services.waterCastles.title', descKey: 'pages.waterCastles.intro', image: '/images/castillos-acuaticos/castillo-hinchable-acuatico-castillo-agua-1.jpg' },
+  { to: '/castillos-tobogan', icon: '🎢', titleKey: 'home.services.slideCastles.title', descKey: 'home.services.slideCastles.description', image: '/images/castillos-tobogan/castillo-hinchable-tobogan-robot-8.jpg' },
+  { to: '/toro-mecanico', icon: '🐂', titleKey: 'home.services.mechanicalBull.title', descKey: 'home.services.mechanicalBull.description', image: '/images/toro-mecanico/toro-mecanico_toro-mecanico5.jpg' },
+  { to: '/animaciones', icon: '🎭', titleKey: 'home.services.animations.title', descKey: 'home.services.animations.description', image: '/images/animaciones/animacion-infantil-anmadoras-1.jpg' },
+  { to: '/fiestas-ayuntamiento', icon: '🎉', titleKey: 'home.services.townHallParties.title', descKey: 'home.services.townHallParties.description', image: '/images/castillos-grandes/castillo-hinchable-grande-barco-10.jpg' },
 ];
 
 const stats = [
@@ -125,9 +126,7 @@ const safetyDescriptionHtml = t(locale, 'home.safety.description').replace(/\*\*
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
       {servicesList.map((service) => {
         const title = t(locale, service.titleKey);
-        const desc = service.descParams.length
-          ? t(locale, service.descKey, ...service.descParams.map((k) => t(locale, k)))
-          : t(locale, service.descKey);
+        const desc = t(locale, service.descKey);
         return (
           <div class="card group overflow-hidden relative flex flex-col h-full hover:border-orange-300">
             <a href={switchLocalePath(basePath, service.to)} class="block">

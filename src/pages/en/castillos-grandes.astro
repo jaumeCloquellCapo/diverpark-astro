@@ -1,4 +1,5 @@
 ---
+import CastleFacts from '../../components/CastleFacts.astro';
 import ImageGallery from '../../components/ImageGallery.astro';
 import PageLayout from '../../layouts/PageLayout.astro';
 import { Schema } from 'astro-seo-schema';
@@ -84,6 +85,8 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
       </div>
     </div>
   </section>
+
+  <CastleFacts locale={locale} />
 
   <section id="galeria" class="py-20 bg-gray-50">
     <div class="container mx-auto px-4">

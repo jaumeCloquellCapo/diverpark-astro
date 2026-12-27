@@ -117,7 +117,7 @@
     "home": {
       "meta": {
         "title": "Castillos hinchables y toro mecánico en Mallorca | Alquiler | Diverpark",
-        "description": "Alquiler de castillos hinchables y toro mecánico en Mallorca para fiestas, comuniones y eventos. Castillos hinchables, toro mecánico, fiestas infantiles y de ayuntamiento. Más de 15 años de experiencia. ¡Reserva en Palma y toda la isla!",
+        "description": "Alquiler de castillos hinchables en Mallorca con montaje incluido. Toro mecánico, fiestas de agua y animaciones para comuniones, cumpleaños y fiestas.",
         "keywords": "toro mecánico mallorca, alquiler toro mecánico, castillos hinchables mallorca, castillos hinchables fiestas, fiestas de espuma mallorca, comuniones mallorca, fiestas de ayuntamiento mallorca, alquiler castillos hinchables comuniones, fiestas infantiles mallorca, castillos hinchables palma"
       }
     },
@@ -219,7 +219,43 @@
       "meta": {
         "title": "Alquiler de Castillos Acuáticos en Mallorca",
         "description": "Alquiler de castillos hinchables acuáticos en Mallorca para fiestas de verano, comuniones y eventos al aire libre."
-      }
+      },
+      "sections": [
+        {
+          "title": "Castillos con agua para el verano",
+          "text": "Son hinchables pensados para usarse con agua, ideales para fiestas al aire libre cuando aprieta el calor: cumpleaños de verano, comuniones, fiestas de ayuntamiento y celebraciones en fincas o jardines."
+        },
+        {
+          "title": "Castillo acuático, catapulta y tatamis",
+          "text": "Tenemos distintos modelos: castillos acuáticos, catapulta de agua y castillos con tatamis. Si quieres más, puedes añadir un cañón de espuma y montar una fiesta de agua completa."
+        },
+        {
+          "title": "Qué necesitamos en el lugar",
+          "text": "Hace falta una zona llana al aire libre, una toma de agua y una toma de corriente cercanas. Nosotros nos encargamos del montaje y del desmontaje. Envíanos una foto del espacio y te decimos qué modelo cabe."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto cuesta alquilar un castillo hinchable acuático?",
+          "a": "Depende del modelo, la duración y la ubicación. Pídenos presupuesto por WhatsApp con la fecha y el municipio; no tiene compromiso."
+        },
+        {
+          "q": "¿Qué hace falta para instalarlo?",
+          "a": "Una superficie llana al aire libre, agua y electricidad cerca. El montaje y el desmontaje están incluidos."
+        },
+        {
+          "q": "¿Los castillos acuáticos tienen seguro?",
+          "a": "Sí. Todos nuestros castillos cuentan con seguro de responsabilidad civil y cumplen la normativa de seguridad UNE14960."
+        },
+        {
+          "q": "¿Qué diferencia hay con una fiesta de agua?",
+          "a": "El castillo acuático es un hinchable con agua. La fiesta de agua combina varias atracciones, como tatamis, catapulta, cañón de espuma y castillos acuáticos."
+        },
+        {
+          "q": "¿En qué zonas trabajáis?",
+          "a": "En toda Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca, Muro y cualquier otro municipio."
+        }
+      ]
     },
     "slideCastles": {
       "title": "Castillos Hinchables con Tobogán",
@@ -248,7 +284,43 @@
       "meta": {
         "title": "Alquiler de Toro Mecánico en Mallorca",
         "description": "Alquiler de toro mecánico en Mallorca al mejor precio. Diversión asegurada para fiestas, comuniones y eventos. ¡Reserva ahora tu toro mecánico!"
-      }
+      },
+      "sections": [
+        {
+          "title": "Un reto para todo tipo de fiestas",
+          "text": "El toro mecánico anima tanto a los que suben como a los que miran. Lo alquilamos en Mallorca para bodas, despedidas, comuniones, fiestas de ayuntamiento y todo tipo de celebraciones."
+        },
+        {
+          "title": "Toro mecánico o tabla de surf",
+          "text": "Además del toro tenemos una tabla de surf mecánica, con la misma idea: mantener el equilibrio el máximo tiempo posible. Puedes ver las dos en la galería y preguntarnos cuál encaja mejor en tu evento."
+        },
+        {
+          "title": "Qué necesitamos en el lugar",
+          "text": "Nos desplazamos a toda la isla y nos encargamos del montaje y del desmontaje. Hace falta una superficie llana y una toma de corriente cercana. Envíanos una foto del sitio y te confirmamos si hay espacio suficiente."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto cuesta alquilar un toro mecánico en Mallorca?",
+          "a": "Depende de la duración del evento y del municipio. Dinos la fecha, el lugar y las horas y te enviamos un presupuesto sin compromiso."
+        },
+        {
+          "q": "¿El montaje está incluido?",
+          "a": "Sí. El montaje y el desmontaje están incluidos en el servicio."
+        },
+        {
+          "q": "¿A qué zonas de Mallorca lleváis el toro mecánico?",
+          "a": "A toda la isla: Palma, Calvià, Llucmajor, Manacor, Inca, Muro y cualquier otro municipio."
+        },
+        {
+          "q": "¿Se puede alquilar para una boda o una despedida?",
+          "a": "Sí. Es una de las atracciones que ofrecemos para bodas y despedidas, además de comuniones y fiestas de ayuntamiento."
+        },
+        {
+          "q": "¿Se puede combinar con castillos hinchables?",
+          "a": "Sí. Puedes reservar el toro mecánico junto con castillos hinchables, fiesta de agua o animación infantil para el mismo evento."
+        }
+      ]
     },
     "communions": {
       "title": "Comuniones en Mallorca",
@@ -272,13 +344,47 @@
     },
     "townHallParties": {
       "title": "Fiestas de Ayuntamiento",
-      "subtitle": "Servicio profesional para fiestas municipales",
-      "intro": "En DiverPark ofrecemos servicio profesional para fiestas de ayuntamiento en Mallorca. Castillos hinchables grandes, fiestas de agua y animaciones para fiestas municipales.",
+      "subtitle": "Hinchables, toro mecánico, agua y animación para fiestas patronales y municipales",
+      "intro": "Preparamos fiestas de ayuntamiento en toda Mallorca. Llevamos castillos hinchables grandes, toro mecánico, fiesta de agua y espuma, y animación infantil para que haya algo para cada edad.",
       "galleryTitle": "Fiestas Municipales",
       "meta": {
-        "title": "Fiestas de Ayuntamiento en Mallorca | Castillos Hinchables",
-        "description": "Servicio profesional para fiestas de ayuntamiento en Mallorca. Castillos hinchables grandes y animaciones."
-      }
+        "title": "Atracciones para Fiestas de Ayuntamiento Mallorca",
+        "description": "Castillos hinchables, toro mecánico, fiesta de agua y espuma y animación para fiestas de ayuntamiento en Mallorca. Montaje incluido y seguro de responsabilidad civil."
+      },
+      "h1": "Atracciones para Fiestas de Ayuntamiento en Mallorca",
+      "servicesTitle": "Qué podemos llevar a tu municipio",
+      "sections": [
+        {
+          "title": "Un solo proveedor para toda la jornada",
+          "text": "Puedes combinar varias atracciones el mismo día: hinchables para los pequeños, toro mecánico para jóvenes y adultos, y fiesta de espuma para refrescar la tarde. Nosotros coordinamos el montaje y el desmontaje."
+        },
+        {
+          "title": "Seguridad para eventos públicos",
+          "text": "Todos nuestros castillos cuentan con seguro de responsabilidad civil, pasan revisiones y cumplen la normativa UNE14960."
+        },
+        {
+          "title": "Qué necesitamos para preparar el presupuesto",
+          "text": "La fecha, el horario, el lugar (plaza, polideportivo, parque…) y una idea del público que esperáis. También si hay toma de corriente y, para las atracciones de agua, toma de agua."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Trabajáis en todos los municipios de Mallorca?",
+          "a": "Sí. Nos desplazamos a toda la isla: Palma, Calvià, Llucmajor, Manacor, Inca, Muro y cualquier otro municipio."
+        },
+        {
+          "q": "¿Los castillos tienen seguro?",
+          "a": "Sí. Todos cuentan con seguro de responsabilidad civil y cumplen la normativa UNE14960."
+        },
+        {
+          "q": "¿Se pueden contratar varias atracciones a la vez?",
+          "a": "Sí. Podemos preparar un presupuesto único con castillos, toro mecánico, fiesta de agua y animación."
+        },
+        {
+          "q": "¿El montaje está incluido?",
+          "a": "Sí, el montaje y el desmontaje están incluidos."
+        }
+      ]
     },
     "about": {
       "title": "Sobre Nosotros",
@@ -361,11 +467,11 @@
       "description": "Ofrecemos {0} para todo tipo de eventos: {1} y celebraciones especiales. También disponemos de {2} y animaciones infantiles para hacer tu evento inolvidable.",
       "smallCastles": {
         "title": "Castillos Pequeños",
-        "description": "{0} perfectos para {1} en Mallorca. Los más pequeños de la casa disfrutarán a sus anchas en nuestros castillos pensados especialmente para ellos."
+        "description": "Para cumpleaños y comuniones con los más pequeños, también en espacios reducidos. Elige entre Spider, Bob Esponja, Hello Kitty, Safari Park y más."
       },
       "largeCastles": {
         "title": "Castillos Gigantes",
-        "description": "{0} ideales para {1} en Mallorca. Más siempre es más cuando se trata de disfrutar."
+        "description": "Más capacidad para fiestas de ayuntamiento, comuniones y grandes eventos: barco, avión, dragón, castillo romano y otros."
       },
       "waterCastles": {
         "title": "Castillos Acuáticos",
@@ -373,7 +479,7 @@
       },
       "slideCastles": {
         "title": "Castillos con Tobogán",
-        "description": "{0} para {1} en Mallorca. El tamaño perfecto de la diversión."
+        "description": "Saltar y deslizarse en el mismo hinchable. Modelos de robot, granja, ola, dragón, Fórmula 1 y fantasía."
       },
       "waterParty": {
         "title": "Fiesta de Agua y Castillos Acuáticos",
@@ -381,19 +487,19 @@
       },
       "mechanicalBull": {
         "title": "Toro Mecánico",
-        "description": "{0} para {1}. Diversión y adrenalina garantizadas para todas las edades."
+        "description": "¿Quién aguanta más? Toro mecánico y tabla de surf para bodas, despedidas, comuniones y fiestas de pueblo."
       },
       "animations": {
         "title": "Animaciones",
-        "description": "{0} para {1}. Magos profesionales y espectáculos de entretenimiento."
+        "description": "Magos, payasos, pintacaras y espectáculos infantiles para que nadie se aburra en tu fiesta."
       },
       "communions": {
         "title": "Comuniones",
-        "description": "Alquiler de castillos hinchables para comuniones en Mallorca. Fiestas de espuma y animaciones para hacer que la comunión de tu hijo sea inolvidable."
+        "description": "Reúne en un solo día castillos hinchables, fiesta de agua y animación para la comunión de tu hijo o hija."
       },
       "townHallParties": {
         "title": "Fiestas de Ayuntamiento",
-        "description": "Castillos hinchables para fiestas de ayuntamiento en Mallorca. Servicio profesional para fiestas municipales con castillos gigantes y fiestas de espuma."
+        "description": "Castillos grandes, toro mecánico, fiesta de agua y espuma, y animación para fiestas patronales y municipales en toda la isla."
       }
     },
     "faq": {
@@ -518,5 +624,16 @@
     "notFoundMessage": "Lo sentimos, la página que buscas no existe.",
     "general": "Algo salió mal",
     "goHome": "Volver al inicio"
+  },
+  "castleFacts": {
+    "title": "Presupuesto y condiciones",
+    "priceLabel": "Presupuesto",
+    "price": "El precio depende del servicio, la duración y la ubicación. Pide presupuesto sin compromiso por WhatsApp.",
+    "areaLabel": "Zonas",
+    "area": "Toda Mallorca: Palma, Calvià, Llucmajor, Manacor, Inca y cualquier otro municipio.",
+    "includesLabel": "Qué incluye",
+    "includes": "Montaje y desmontaje.",
+    "safetyLabel": "Seguridad",
+    "safety": "Seguro de responsabilidad civil y normativa UNE14960."
   }
 }
