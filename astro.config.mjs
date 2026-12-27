@@ -32,6 +32,8 @@ for (const base of ['', '/ca', '/en']) {
 export default defineConfig({
   site: 'https://diverpark.net',
   output: 'static',
+  // Conserva los espacios entre enlaces y botones contiguos (Astro 7 los elimina por defecto)
+  compressHTML: true,
   redirects,
 
   i18n: {
