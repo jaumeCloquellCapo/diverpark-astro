@@ -1,0 +1,29 @@
+---
+import ResponsiveImage from './ResponsiveImage.astro';
+import { getBasePath, switchLocalePath, t, whatsappLink } from '../utils/i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const href = switchLocalePath(getBasePath(locale), '/toro-mecanico');
+---
+
+<section id="toro-mecanico" class="py-16 md:py-20 bg-white border-t border-gray-100">
+  <div class="container-custom">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+      <a href={href} class="block rounded-3xl overflow-hidden shadow-xl">
+        <ResponsiveImage src="/images/toro-mecanico/toro-mecanico_toro-mecanico5.jpg" sizes="(min-width: 1024px) 600px, 100vw" alt={t(locale, 'gallery.imageAlt', t(locale, 'nav.mechanicalBull'))} width="1024" height="768" loading="lazy" class="w-full h-72 md:h-[400px] object-cover" />
+      </a>
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-tight font-display">{t(locale, 'bullPromo.title')}</h2>
+        <p class="text-lg text-gray-600 mb-8 leading-relaxed">{t(locale, 'bullPromo.text')}</p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href={href} class="btn-secondary text-center">{t(locale, 'bullPromo.link')}</a>
+          <a href={whatsappLink(locale, 'service', t(locale, 'nav.mechanicalBull'))} target="_blank" rel="noopener noreferrer" class="btn-whatsapp inline-flex items-center justify-center text-center">{t(locale, 'common.requestQuote')}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

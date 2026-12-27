@@ -1,4 +1,5 @@
 ---
+import MechanicalBullPromo from './MechanicalBullPromo.astro';
 import ResponsiveImage from './ResponsiveImage.astro';
 import { t, switchLocalePath, whatsappLink } from '../utils/i18n';
 
@@ -30,6 +31,8 @@ const stats = [
 
 const safetyDescriptionHtml = t(locale, 'home.safety.description').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
 ---
+
+<MechanicalBullPromo locale={locale} />
 
 <!-- Sobre Nosotros -->
 <section id="sobre-nosotros" class="section-padding bg-gradient-to-br from-yellow-50 via-orange-50 to-pink-50 relative overflow-hidden">

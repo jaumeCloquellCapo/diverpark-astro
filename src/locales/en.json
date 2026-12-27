@@ -24,7 +24,7 @@
   "hero": {
     "title": "DIVERPARK",
     "subtitle": "Bouncy castle hire in Mallorca",
-    "description": "Foam Parties, Communions and Town Hall Parties | Over 15 years of experience",
+    "description": "Bouncy Castle and Mechanical Bull Hire in Mallorca | Over 15 years of experience",
     "reserve": "Book Now",
     "viewServices": "View Services"
   },
@@ -651,5 +651,10 @@
     "general": "Hello! I'm interested in your services",
     "service": "Hello! I'm interested in: {0}",
     "castle": "Hello! I'd like to hire: {0}"
+  },
+  "bullPromo": {
+    "title": "Mechanical bull hire in Mallorca",
+    "text": "Who can hold on longest? We bring the mechanical bull to weddings, stag and hen parties, communions and town festivals across the island, with setup and takedown included. We also have a mechanical surfboard.",
+    "link": "See the mechanical bull"
   }
 }
