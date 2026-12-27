@@ -37,9 +37,9 @@ const images = [
 ];
 
 const baseUrl = 'https://diverpark.net';
-const path = '/cumpleanos';
+const path = '/cumpleanos/';
 const pageUrl = `${baseUrl}${path}`;
-const homeUrl = baseUrl;
+const homeUrl = `${baseUrl}/`;
 const jsonLdGraph = [
   {
     '@context': 'https://schema.org',
@@ -67,7 +67,7 @@ const schemaItem = { '@context': 'https://schema.org' as const, '@graph': jsonLd
 const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count}', String(images.length));
 ---
 
-<PageLayout title={`${title} | DIVERPARK`} description={description} wrapperClass="bg-white">
+<PageLayout title={`${title} | Diverpark`} description={description} wrapperClass="bg-white">
   <Fragment slot="head">
     <meta property="og:image" content={ogImage} />
     <Schema item={schemaItem as import('schema-dts').Graph} />
@@ -106,7 +106,7 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
         <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4 font-display">{t(locale, 'pages.birthdays.galleryTitle')}</h2>
         <p class="text-lg text-gray-600">{imagesAvailableText}</p>
       </div>
-      <ImageGallery images={images} alt={description} groupByCastle={true} locale={locale} />
+      <ImageGallery images={images} groupByCastle={true} locale={locale} />
     </div>
   </section>
 

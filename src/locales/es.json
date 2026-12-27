@@ -123,6 +123,7 @@
     },
     "waterParty": {
       "title": "Fiesta de Agua",
+      "h1": "Alquiler de Fiesta de Agua y Espuma en Mallorca",
       "subtitle": "La diversión más refrescante para tus eventos en Mallorca",
       "intro": "En DiverPark ofrecemos fiestas de agua en Mallorca para todo tipo de eventos: comuniones, fiestas de ayuntamiento, fiestas infantiles y celebraciones especiales. Nuestras atracciones acuáticas son perfectas para refrescarse y disfrutar al máximo en los calurosos días de verano en Mallorca.",
       "galleryTitle": "Nuestras Atracciones de Agua",
@@ -155,22 +156,24 @@
         "item4": "Ideal para eventos al aire libre"
       },
       "meta": {
-        "title": "Fiesta de Agua y Castillos Acuáticos en Mallorca | Tatamis, Catapulta, Cañón de Espuma y Castillos",
+        "title": "Fiesta de Agua y Espuma en Mallorca",
         "description": "Fiesta de agua y castillos acuáticos en Mallorca para comuniones, fiestas de ayuntamiento y fiestas infantiles. Alquiler de tatamis, catapulta de agua, cañón de espuma y castillos hinchables acuáticos."
       }
     },
     "animations": {
       "title": "Animaciones Infantiles",
+      "h1": "Animaciones Infantiles en Mallorca",
       "subtitle": "Entretenimiento profesional para tus eventos en Mallorca",
       "intro": "En DiverPark contamos con los mejores animadores y artistas para tus eventos en Mallorca. Magos, payasos, espectáculos musicales y mucho más para comuniones, fiestas de ayuntamiento y celebraciones especiales.",
       "galleryTitle": "Nuestros Artistas",
       "meta": {
-        "title": "Animaciones Infantiles en Mallorca | Magos y Espectáculos",
+        "title": "Animaciones Infantiles y Magos en Mallorca",
         "description": "Animaciones infantiles profesionales en Mallorca para comuniones, fiestas de ayuntamiento y fiestas. Magos, payasos y espectáculos."
       }
     },
     "mats": {
       "title": "Colchonetas Hinchables",
+      "h1": "Alquiler de Colchonetas Hinchables en Mallorca",
       "subtitle": "Diversión segura para fiestas y eventos",
       "intro": "Alquiler de colchonetas hinchables en Mallorca para fiestas infantiles, eventos y celebraciones. Una opción divertida y segura para complementar tu evento con Diverpark.",
       "castlesSectionTitle": "Nuestros castillos hinchables",
@@ -180,48 +183,52 @@
       "ctaTitle": "¿Quieres colchonetas hinchables para tu evento?",
       "ctaDescription": "Escríbenos por WhatsApp y te informamos de disponibilidad, montaje y opciones según tu fiesta.",
       "meta": {
-        "title": "Alquiler de Colchonetas Hinchables en Mallorca | Colchoneta para Fiestas | Diverpark",
+        "title": "Alquiler de Colchonetas Hinchables en Mallorca",
         "description": "Alquiler de colchonetas hinchables en Mallorca. Colchoneta para fiestas infantiles, eventos y comuniones. Castillos hinchables. Montaje profesional y diversión segura con Diverpark.",
         "keywords": "colchoneta mallorca, colchonetas hinchables mallorca, alquiler colchoneta, colchoneta hinchable fiestas, colchoneta para fiestas infantiles, castillos hinchables mallorca, colchonetas inflables"
       }
     },
     "smallCastles": {
       "title": "Castillos Hinchables Pequeños",
+      "h1": "Alquiler de Castillos Hinchables Pequeños en Mallorca",
       "subtitle": "Perfectos para los más pequeños de la casa",
       "intro": "Nuestros castillos hinchables pequeños son ideales para fiestas infantiles, comuniones y eventos donde los protagonistas son los más pequeños. Seguros, divertidos y perfectos para espacios reducidos.",
       "galleryTitle": "Nuestros Castillos Pequeños",
       "meta": {
-        "title": "Castillos Hinchables Pequeños en Mallorca | Alquiler para Fiestas",
+        "title": "Alquiler de Castillos Hinchables Pequeños en Mallorca",
         "description": "Alquiler de castillos hinchables pequeños en Mallorca para fiestas infantiles, comuniones y eventos. Perfectos para los más pequeños."
       }
     },
     "largeCastles": {
       "title": "Castillos Hinchables Grandes",
+      "h1": "Alquiler de Castillos Hinchables Grandes en Mallorca",
       "subtitle": "Diversión a lo grande para tus eventos",
       "intro": "Nuestros castillos hinchables grandes son perfectos para fiestas de ayuntamiento, comuniones y grandes eventos. Mayor diversión, mayor capacidad y máxima seguridad.",
       "galleryTitle": "Nuestros Castillos Grandes",
       "meta": {
-        "title": "Castillos Hinchables Grandes en Mallorca | Alquiler para Eventos",
+        "title": "Alquiler de Castillos Hinchables Grandes en Mallorca",
         "description": "Alquiler de castillos hinchables grandes en Mallorca para fiestas de ayuntamiento, comuniones y grandes eventos."
       }
     },
     "waterCastles": {
       "title": "Castillos Hinchables Acuáticos",
+      "h1": "Alquiler de Castillos Hinchables Acuáticos en Mallorca",
       "subtitle": "Refrescante diversión para el verano",
       "intro": "Nuestros castillos hinchables acuáticos son perfectos para los días calurosos de verano en Mallorca. Ideales para comuniones, fiestas de ayuntamiento y eventos al aire libre.",
       "galleryTitle": "Nuestros Castillos Acuáticos",
       "meta": {
-        "title": "Castillos Hinchables Acuáticos en Mallorca | Alquiler para Fiestas",
+        "title": "Alquiler de Castillos Acuáticos en Mallorca",
         "description": "Alquiler de castillos hinchables acuáticos en Mallorca para fiestas de verano, comuniones y eventos al aire libre."
       }
     },
     "slideCastles": {
       "title": "Castillos Hinchables con Tobogán",
+      "h1": "Alquiler de Castillos Hinchables con Tobogán en Mallorca",
       "subtitle": "Emoción y adrenalina garantizadas",
       "intro": "Nuestros castillos hinchables con tobogán combinan diversión y emoción. Perfectos para comuniones, fiestas de ayuntamiento y todo tipo de eventos en Mallorca.",
       "galleryTitle": "Nuestros Castillos con Tobogán",
       "meta": {
-        "title": "Castillos Hinchables con Tobogán en Mallorca | Alquiler",
+        "title": "Alquiler de Castillos con Tobogán en Mallorca",
         "description": "Alquiler de castillos hinchables con tobogán en Mallorca para comuniones, fiestas de ayuntamiento y eventos."
       },
       "ctaTitle": "¿Listo para reservar?",
@@ -232,13 +239,14 @@
     },
     "mechanicalBull": {
       "title": "Alquiler de Toro Mecánico Mallorca",
+      "h1": "Alquiler de Toro Mecánico en Mallorca",
       "subtitle": "La atracción estrella para fiestas y eventos",
       "intro": "¿Buscas el mejor alquiler de toro mecánico en Mallorca? Nuestro toro mecánico es la atracción perfecta para añadir emoción y diversión a tus eventos. Ideal para comuniones, bodas, fiestas de ayuntamiento, despedidas y todo tipo de celebraciones. ¡Diversión y adrenalina garantizadas al mejor precio!",
       "galleryTitle": "Nuestro Toro Mecánico",
       "mechanicalBullGalleryTitle": "Toro Mecánico",
       "surfBoardGalleryTitle": "Tabla de Surf",
       "meta": {
-        "title": "Alquiler de Toro Mecánico Mallorca | Diverpark",
+        "title": "Alquiler de Toro Mecánico en Mallorca",
         "description": "Alquiler de toro mecánico en Mallorca al mejor precio. Diversión asegurada para fiestas, comuniones y eventos. ¡Reserva ahora tu toro mecánico!"
       }
     },
@@ -248,7 +256,7 @@
       "intro": "En DiverPark ofrecemos el servicio más completo para comuniones en Mallorca: castillos hinchables, fiestas de agua y animaciones infantiles. Todo lo necesario para que la comunión de tu hijo sea inolvidable.",
       "galleryTitle": "Comuniones con DiverPark",
       "meta": {
-        "title": "Comuniones en Mallorca | Castillos Hinchables y Animaciones",
+        "title": "Castillos Hinchables para Comuniones en Mallorca",
         "description": "Servicio completo para comuniones en Mallorca. Castillos hinchables, fiestas de agua y animaciones infantiles."
       }
     },
@@ -258,7 +266,7 @@
       "intro": "¿Buscas fiestas de cumpleaños para niños y niñas en Mallorca? En DiverPark ofrecemos castillos hinchables pequeños y castillos con tobogán ideales para cumpleaños de niños y niñas pequeños y de edad media. Haz que la fiesta de tu hijo o hija sea inolvidable con nuestros castillos hinchables: montaje profesional, seguridad garantizada y los mejores precios en Palma y toda la isla.",
       "galleryTitle": "Castillos para Fiestas de Cumpleaños",
       "meta": {
-        "title": "Fiestas de Cumpleaños para Niños y Niñas en Mallorca | Castillos Hinchables | Diverpark",
+        "title": "Fiestas de Cumpleaños Infantiles en Mallorca",
         "description": "Alquiler de castillos hinchables para fiestas de cumpleaños de niños y niñas en Mallorca. Castillos pequeños y con tobogán para cumpleaños. Fiestas para niños y niñas pequeños y de edad media en Palma y toda la isla. Presupuesto sin compromiso."
       }
     },
@@ -317,14 +325,14 @@
         "description": "Nos desplazamos a cualquier punto de la isla para tu evento"
       },
       "meta": {
-        "title": "Sobre Nosotros - DIVERPARK | Castillos Hinchables Mallorca",
+        "title": "Sobre Nosotros",
         "description": "Más de 15 años ofreciendo alquiler de castillos hinchables en Mallorca. Seriedad, profesionalidad y seguridad garantizada. Nos desplazamos a toda la isla."
       }
     },
     "contactPage": {
       "title": "Contacto",
       "meta": {
-        "title": "Contacto - DIVERPARK | Castillos Hinchables Mallorca",
+        "title": "Contacto y Presupuesto",
         "description": "Contacta con DiverPark para reservar castillos hinchables, toro mecánico o animaciones en Mallorca. Presupuesto sin compromiso."
       }
     }
@@ -428,7 +436,8 @@
     "imagesOfCastle": "{count} imágenes de este castillo",
     "reserve": "Reservar",
     "viewImages": "Ver {count} imágenes",
-    "imagesAvailable": "{count} imágenes disponibles"
+    "imagesAvailable": "{count} imágenes disponibles",
+    "imageAlt": "{0} en Mallorca - Diverpark"
   },
   "cookieBanner": {
     "message": "Utilizamos cookies propias y de terceros para mejorar nuestros servicios. Si continúa navegando, consideramos que acepta su uso.",
@@ -439,7 +448,7 @@
   "legal": {
     "title": "AVISO LEGAL Y CONDICIONES GENERALES DE USO",
     "siteName": "diverpark.net",
-    "metaTitle": "Aviso Legal - DIVERPARK",
+    "metaTitle": "Aviso Legal",
     "metaDescription": "Aviso legal y condiciones generales de uso de diverpark.net - Alquiler de castillos hinchables en Mallorca",
     "section1": "I. INFORMACIÓN GENERAL\nEn cumplimiento con el deber de información dispuesto en la Ley 34/2002 de Servicios de la Sociedad de la Información y el Comercio Electrónico (LSSI-CE) de 11 de julio, se facilitan a continuación los siguientes datos de información general de este sitio web:\n\nLa titularidad de este sitio web, diverpark.net, (en adelante, Sitio Web) la ostenta: catalina capo alzamora, y cuyos datos de contacto son:\n\nTeléfono de contacto: 670305469\n\nEmail de contacto: catidiver@hotmail.com",
     "section2": "II. TÉRMINOS Y CONDICIONES GENERALES DE USO\nEl objeto de las condiciones: El Sitio Web\nEl objeto de las presentes Condiciones Generales de Uso (en adelante, Condiciones) es regular el acceso y la utilización del Sitio Web. A los efectos de las presentes Condiciones se entenderá como Sitio Web: la apariencia externa de los interfaces de pantalla, tanto de forma estática como de forma dinámica, es decir, el árbol de navegación; y todos los elementos integrados tanto en los interfaces de pantalla como en el árbol de navegación (en adelante, Contenidos) y todos aquellos servicios o recursos en línea que en su caso ofrezca a los Usuarios (en adelante, Servicios).\n\ndiverpark se reserva la facultad de modificar, en cualquier momento, y sin aviso previo, la presentación y configuración del Sitio Web y de los Contenidos y Servicios que en él pudieran estar incorporados. El Usuario reconoce y acepta que en cualquier momento diverpark pueda interrumpir, desactivar y/o cancelar cualquiera de estos elementos que se integran en el Sitio Web o el acceso a los mismos.\n\nEl acceso al Sitio Web por el Usuario tiene carácter libre y, por regla general, es gratuito sin que el Usuario tenga que proporcionar una contraprestación para poder disfrutar de ello, salvo en lo relativo al coste de conexión a través de la red de telecomunicaciones suministrada por el proveedor de acceso que hubiere contratado el Usuario.\n\nLa utilización de los Contenidos no requiere previa suscripción o registro alguno.\n\nEl Usuario\nEl acceso, la navegación y uso del Sitio Web, confiere la condición de Usuario, por lo que se aceptan, desde que se inicia la navegación por el Sitio Web, todas las Condiciones aquí establecidas, así como sus ulteriores modificaciones, sin perjuicio de la aplicación de la correspondiente normativa legal de obligado cumplimiento según el caso. Dada la relevancia de lo anterior, se recomienda al Usuario leerlas cada vez que visite el Sitio Web.\n\nEl Sitio Web de diverpark proporciona gran diversidad de información, servicios y datos. El Usuario asume su responsabilidad para realizar un uso correcto del Sitio Web. Esta responsabilidad se extenderá a:\n\nUn uso de la información, Contenidos y/o Servicios y datos ofrecidos por diverpark sin que sea contrario a lo dispuesto por las presentes Condiciones, la Ley, la moral o el orden público, o que de cualquier otro modo puedan suponer lesión de los derechos de terceros o del mismo funcionamiento del Sitio Web.\nLa veracidad y licitud de las informaciones aportadas por el Usuario en los formularios extendidos por diverpark para el acceso a ciertos Contenidos o Servicios ofrecidos por el Sitio Web. En todo caso, el Usuario notificará de forma inmediata a diverpark acerca de cualquier hecho que permita el uso indebido de la información registrada en dichos formularios, tales como, pero no solo, el robo, extravío, o el acceso no autorizado a identificadores y/o contraseñas, con el fin de proceder a su inmediata cancelación.\nEl mero acceso a este Sitio Web no supone entablar ningún tipo de relación de carácter comercial entre diverpark y el Usuario.\n\nSiempre en el respeto de la legislación vigente, este Sitio Web de diverpark se dirige a todas las personas, sin importar su edad, que puedan acceder y/o navegar por las páginas del Sitio Web.",

@@ -1,5 +1,5 @@
 ---
-import { t } from '../utils/i18n';
+import { t, switchLocalePath } from '../utils/i18n';
 
 interface NavLinkSub {
   href: string;
@@ -63,7 +63,7 @@ const menuId = 'mobile-menu-details';
             <div class="space-y-0.5">
               {link.sub.map((sub) => (
                 <a
-                  href={`${basePath}${sub.href}`}
+                  href={switchLocalePath(basePath, sub.href)}
                   class="mobile-menu-link flex items-center min-h-[48px] py-3 px-5 text-base font-medium text-gray-800 rounded-xl transition-colors"
                   data-close-menu
                 >
@@ -74,7 +74,7 @@ const menuId = 'mobile-menu-details';
           </div>
         ) : (
           <a
-            href={link.href ? `${basePath}${link.href}` : basePath || '/'}
+            href={switchLocalePath(basePath, link.href ?? '')}
             class="mobile-menu-link mobile-menu-link-main flex items-center min-h-[48px] py-3 px-5 text-base font-bold text-gray-900 rounded-xl transition-colors mb-0.5"
             data-close-menu
           >
@@ -86,7 +86,7 @@ const menuId = 'mobile-menu-details';
 
     <div class="mobile-menu-footer border-t border-gray-200 pt-4 pb-6 px-4 mt-2">
       <a
-        href={`${basePath}/contacto`}
+        href={switchLocalePath(basePath, '/contacto')}
         class="mobile-menu-cta flex items-center justify-center min-h-[52px] py-3 px-6 text-base font-bold rounded-xl text-white transition-colors w-full"
         data-close-menu
       >

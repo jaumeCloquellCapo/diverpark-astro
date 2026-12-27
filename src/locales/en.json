@@ -109,7 +109,9 @@
     "requestQuote": "Request Quote",
     "idealFor": "Ideal for",
     "features": "Features",
-    "ourGallery": "Our Gallery"
+    "ourGallery": "Our Gallery",
+    "viewFullGallery": "View full gallery",
+    "viewGalleryButton": "View Gallery"
   },
   "pages": {
     "home": {
@@ -121,6 +123,7 @@
     },
     "waterParty": {
       "title": "Water Party",
+      "h1": "Water and Foam Party Hire in Mallorca",
       "subtitle": "The most refreshing fun for your events in Mallorca",
       "intro": "At DiverPark we offer water parties in Mallorca for all types of events: communions, town hall parties, children's parties and special celebrations. Our water attractions are perfect for cooling off and having maximum fun on hot summer days in Mallorca.",
       "galleryTitle": "Our Water Attractions",
@@ -153,22 +156,24 @@
         "item4": "Ideal for outdoor events"
       },
       "meta": {
-        "title": "Water Party and Water Castles in Mallorca | Tatamis, Catapult, Foam Cannon and Castles",
+        "title": "Water and Foam Party Hire in Mallorca",
         "description": "Water party and water castles in Mallorca for communions, town hall parties and children's parties. Rental of tatamis, water catapult, foam cannon and inflatable water castles."
       }
     },
     "animations": {
       "title": "Children's Entertainment",
+      "h1": "Children's Entertainment in Mallorca",
       "subtitle": "Professional entertainment for your events in Mallorca",
       "intro": "At DiverPark we have the best entertainers and artists for your events in Mallorca. Magicians, clowns, musical shows and much more for communions, town hall parties and special celebrations.",
       "galleryTitle": "Our Artists",
       "meta": {
-        "title": "Children's Entertainment in Mallorca | Magicians and Shows",
+        "title": "Children's Entertainers in Mallorca",
         "description": "Professional children's entertainment in Mallorca for communions, town hall parties and parties. Magicians, clowns and shows."
       }
     },
     "mats": {
       "title": "Inflatable Mats",
+      "h1": "Inflatable Mat Hire in Mallorca",
       "subtitle": "Safe fun for parties and events",
       "intro": "Inflatable mats rental in Mallorca for kids' parties, events and celebrations. A fun and safe add‑on to complement your event with Diverpark.",
       "castlesSectionTitle": "Our bouncy castles",
@@ -178,48 +183,52 @@
       "ctaTitle": "Need inflatable mats for your event?",
       "ctaDescription": "Message us on WhatsApp and we'll tell you availability, setup and options for your party.",
       "meta": {
-        "title": "Inflatable Mats Rental in Mallorca | Bouncy Mat for Parties | Diverpark",
+        "title": "Inflatable Mat Hire in Mallorca",
         "description": "Inflatable mats rental in Mallorca. Bouncy mat for kids' parties, events and communions. Bouncy castles. Professional setup and safe fun with Diverpark.",
         "keywords": "inflatable mat mallorca, bouncy mat mallorca, inflatable mats rental mallorca, bouncy mat for parties, bouncy castles mallorca, inflatable mats kids party"
       }
     },
     "smallCastles": {
       "title": "Small Bouncy Castles",
+      "h1": "Small Bouncy Castle Hire in Mallorca",
       "subtitle": "Perfect for the little ones",
       "intro": "Our small bouncy castles are ideal for children's parties, communions and events where the little ones are the stars. Safe, fun and perfect for small spaces.",
       "galleryTitle": "Our Small Castles",
       "meta": {
-        "title": "Small Bouncy Castles in Mallorca | Party Rental",
+        "title": "Small Bouncy Castle Hire in Mallorca",
         "description": "Small bouncy castle rental in Mallorca for children's parties, communions and events. Perfect for the little ones."
       }
     },
     "largeCastles": {
       "title": "Large Bouncy Castles",
+      "h1": "Large Bouncy Castle Hire in Mallorca",
       "subtitle": "Big fun for your events",
       "intro": "Our large bouncy castles are perfect for town hall parties, communions and big events. More fun, more capacity and maximum safety.",
       "galleryTitle": "Our Large Castles",
       "meta": {
-        "title": "Large Bouncy Castles in Mallorca | Event Rental",
+        "title": "Large Bouncy Castle Hire in Mallorca",
         "description": "Large bouncy castle rental in Mallorca for town hall parties, communions and big events."
       }
     },
     "waterCastles": {
       "title": "Water Bouncy Castles",
+      "h1": "Water Bouncy Castle Hire in Mallorca",
       "subtitle": "Refreshing fun for summer",
       "intro": "Our water bouncy castles are perfect for hot summer days in Mallorca. Ideal for communions, town hall parties and outdoor events.",
       "galleryTitle": "Our Water Castles",
       "meta": {
-        "title": "Water Bouncy Castles in Mallorca | Party Rental",
+        "title": "Water Bouncy Castle Hire in Mallorca",
         "description": "Water bouncy castle rental in Mallorca for summer parties, communions and outdoor events."
       }
     },
     "slideCastles": {
       "title": "Bouncy Castles with Slide",
+      "h1": "Bouncy Castle with Slide Hire in Mallorca",
       "subtitle": "Excitement and adrenaline guaranteed",
       "intro": "Our bouncy castles with slide combine fun and excitement. Perfect for communions, town hall parties and all types of events in Mallorca.",
       "galleryTitle": "Our Castles with Slide",
       "meta": {
-        "title": "Bouncy Castles with Slide in Mallorca | Rental",
+        "title": "Bouncy Castle with Slide Hire in Mallorca",
         "description": "Bouncy castle with slide rental in Mallorca for communions, town hall parties and events."
       },
       "ctaTitle": "Ready to book?",
@@ -230,13 +239,14 @@
     },
     "mechanicalBull": {
       "title": "Mechanical Bull",
+      "h1": "Mechanical Bull Hire in Mallorca",
       "subtitle": "Fun and adrenaline for all ages",
       "intro": "Our mechanical bull is the perfect attraction to add excitement and fun to your events in Mallorca. Ideal for communions, town hall parties, celebrations and all types of events. Show your balance and resistance!",
       "galleryTitle": "Our Mechanical Bull",
       "mechanicalBullGalleryTitle": "Mechanical Bull",
       "surfBoardGalleryTitle": "Surf Board",
       "meta": {
-        "title": "Mechanical Bull in Mallorca | Rental for Parties and Events",
+        "title": "Mechanical Bull Hire in Mallorca",
         "description": "Mechanical bull rental in Mallorca for communions, town hall parties, celebrations and events. Fun and adrenaline guaranteed."
       }
     },
@@ -246,7 +256,7 @@
       "intro": "At DiverPark we offer the most complete service for communions in Mallorca: bouncy castles, water parties and children's entertainment. Everything you need to make your child's communion unforgettable.",
       "galleryTitle": "Communions with DiverPark",
       "meta": {
-        "title": "Communions in Mallorca | Bouncy Castles and Entertainment",
+        "title": "Bouncy Castles for Communions in Mallorca",
         "description": "Complete service for communions in Mallorca. Bouncy castles, water parties and children's entertainment."
       }
     },
@@ -256,7 +266,7 @@
       "intro": "Looking for birthday parties for boys and girls in Mallorca? At DiverPark we offer small bouncy castles and castles with slide, ideal for young and middle-aged children's birthday parties. Make your child's party unforgettable with our bouncy castles: professional setup, guaranteed safety and the best prices in Palma and across the island.",
       "galleryTitle": "Castles for Birthday Parties",
       "meta": {
-        "title": "Birthday Parties for Boys and Girls in Mallorca | Bouncy Castles | Diverpark",
+        "title": "Children's Birthday Parties in Mallorca",
         "description": "Bouncy castle hire for boys and girls' birthday parties in Mallorca. Small castles and castles with slide for birthdays. Parties for young and middle-aged children in Palma and across the island. Free quote."
       }
     },
@@ -315,14 +325,14 @@
         "description": "We travel to any point on the island for your event"
       },
       "meta": {
-        "title": "About Us - DIVERPARK | Bouncy Castles Mallorca",
+        "title": "About Us",
         "description": "Over 15 years offering bouncy castle rental in Mallorca. Seriousness, professionalism and guaranteed safety. We travel throughout the island."
       }
     },
     "contactPage": {
       "title": "Contact",
       "meta": {
-        "title": "Contact - DIVERPARK | Bouncy Castles Mallorca",
+        "title": "Contact and Quotes",
         "description": "Contact DiverPark to book bouncy castles, mechanical bull or entertainment in Mallorca. No obligation quote."
       }
     }
@@ -426,7 +436,8 @@
     "imagesOfCastle": "{count} images of this castle",
     "reserve": "Reserve",
     "viewImages": "View {count} images",
-    "imagesAvailable": "{count} images available"
+    "imagesAvailable": "{count} images available",
+    "imageAlt": "{0} in Mallorca - Diverpark"
   },
   "cookieBanner": {
     "message": "We use our own and third-party cookies to improve our services. If you continue browsing, we consider that you accept their use.",
@@ -437,7 +448,7 @@
   "legal": {
     "title": "Legal Notice",
     "intro": "Use of the services and/or contents of this website by the user implies their express acceptance of and adherence to all General Terms of Use in the version published on this website, as well as to the data protection policy.",
-    "metaTitle": "Legal Notice - DIVERPARK",
+    "metaTitle": "Legal Notice",
     "metaDescription": "Legal notice of DIVERPARK - Bouncy castle rental in Mallorca",
     "identificationTitle": "Identification",
     "identificationText": "In compliance with Law 34/2002, of July 11, on Services of the Information Society and Electronic Commerce, we inform you that:",

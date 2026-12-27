@@ -96,8 +96,76 @@ const DISPLAY_NAMES: Record<string, string> = {
   'mago-felix': 'Mago Félix',
 };
 
-export function getCastleDisplayName(castleName: string): string {
-  return DISPLAY_NAMES[castleName] ?? castleName.charAt(0).toUpperCase() + castleName.slice(1).replace(/-/g, ' ');
+/** Nombres traducidos; si falta uno se usa el español. */
+const TRANSLATED_NAMES: Record<string, Record<string, string>> = {
+  ca: {
+    'toro-mecanico': 'Toro Mecànic',
+    'surf': 'Taula de Surf',
+    'castillo-agua': 'Castell Aquàtic',
+    'catapulta': 'Catapulta d\'aigua',
+    'tatamis': 'Castell amb Tatamis',
+    'spider': 'Castell Spider',
+    'globos': 'Castell de Globus',
+    'caramelo': 'Castell Caramel',
+    'bob': 'Castell Bob Esponja',
+    'kity': 'Castell Hello Kitty',
+    'multimarino': 'Castell Multimarí',
+    'pressingcatch': 'Castell Pressing Catch',
+    'safari-park': 'Castell Safari Park',
+    'romano': 'Castell Romà',
+    'dragonkan': 'Castell Drac',
+    'toro-dragonkan': 'Castell Toro Drac',
+    'avion': 'Castell Avió',
+    'barco': 'Castell Vaixell',
+    'galactico': 'Castell Galàctic',
+    'rodeo': 'Castell Rodeo',
+    'formula': 'Castell Fórmula 1',
+    'dragon': 'Castell Drac',
+    'fantasia': 'Castell Fantasia',
+    'robot': 'Castell Robot',
+    'granja': 'Castell Granja',
+    'ola': 'Castell Ona',
+    'canon-espuma': 'Canó d\'Escuma',
+    'piscina-bolas': 'Piscina de Bolles',
+    'animadoras': 'Animadores Infantils',
+    'mago-felix': 'Mag Félix',
+  },
+  en: {
+    'toro-mecanico': 'Mechanical Bull',
+    'surf': 'Surfboard Simulator',
+    'castillo-agua': 'Water Castle',
+    'catapulta': 'Water Catapult',
+    'tatamis': 'Castle with Tatamis',
+    'spider': 'Spider Castle',
+    'globos': 'Balloon Castle',
+    'caramelo': 'Candy Castle',
+    'bob': 'SpongeBob Castle',
+    'kity': 'Hello Kitty Castle',
+    'multimarino': 'Sea Life Castle',
+    'pressingcatch': 'Wrestling Castle',
+    'safari-park': 'Safari Park Castle',
+    'romano': 'Roman Castle',
+    'dragonkan': 'Dragon Castle',
+    'toro-dragonkan': 'Bull Dragon Castle',
+    'avion': 'Aeroplane Castle',
+    'barco': 'Ship Castle',
+    'galactico': 'Galactic Castle',
+    'rodeo': 'Rodeo Castle',
+    'formula': 'Formula 1 Castle',
+    'dragon': 'Dragon Castle',
+    'fantasia': 'Fantasy Castle',
+    'robot': 'Robot Castle',
+    'granja': 'Farm Castle',
+    'ola': 'Wave Castle',
+    'canon-espuma': 'Foam Cannon',
+    'piscina-bolas': 'Ball Pit',
+    'animadoras': 'Children\'s Entertainers',
+    'mago-felix': 'Félix the Magician',
+  },
+};
+
+export function getCastleDisplayName(castleName: string, locale = 'es'): string {
+  return TRANSLATED_NAMES[locale]?.[castleName] ?? DISPLAY_NAMES[castleName] ?? castleName.charAt(0).toUpperCase() + castleName.slice(1).replace(/-/g, ' ');
 }
 
 export function getWhatsAppLinkForCastle(castleName: string): string {

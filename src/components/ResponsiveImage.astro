@@ -1,0 +1,16 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { getWebpSrcset } from '../utils/images';
+
+/** <img> con versiones WebP por tamaño; `src` conserva el JPG original como respaldo. */
+interface Props extends Omit<HTMLAttributes<'img'>, 'src' | 'srcset'> {
+  src: string;
+  alt: string;
+  sizes: string;
+}
+
+const { src, alt, sizes, ...rest } = Astro.props;
+const srcset = await getWebpSrcset(src);
+---
+
+<img srcset={srcset} sizes={sizes} src={src} alt={alt} {...rest} />

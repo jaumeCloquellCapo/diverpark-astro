@@ -19,10 +19,13 @@ else {
   else pathWithoutLocale = pathname.slice(1);
 }
 
+// La 404 solo existe en español: desde ella se enlaza a la portada de cada idioma
+if (pathWithoutLocale === "404") pathWithoutLocale = "";
+
 const languageUrls = {
-  es: pathWithoutLocale === "" ? "/" : `/${pathWithoutLocale}`,
-  ca: pathWithoutLocale === "" ? "/ca" : `/ca/${pathWithoutLocale}`,
-  en: pathWithoutLocale === "" ? "/en" : `/en/${pathWithoutLocale}`,
+  es: switchLocalePath("", pathWithoutLocale),
+  ca: switchLocalePath("/ca", pathWithoutLocale),
+  en: switchLocalePath("/en", pathWithoutLocale),
 };
 
 const languages = [

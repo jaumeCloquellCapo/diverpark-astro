@@ -29,8 +29,11 @@ export function getBasePath(locale: string): string {
   return locale === 'es' ? '' : `/${locale}`;
 }
 
-/** Full path for a route in the current locale. path should be '' for home or '/contacto', etc. */
+/**
+ * Full path for a route in the current locale. path should be '' for home or '/contacto', etc.
+ * Siempre con barra final, igual que la URL canónica: sin ella GitHub Pages responde con un 301.
+ */
 export function switchLocalePath(basePath: string, path: string): string {
-  if (path === '/' || path === '') return basePath || '/';
-  return basePath + (path.startsWith('/') ? path : `/${path}`);
+  const route = path.replace(/^\/+|\/+$/g, '');
+  return route ? `${basePath}/${route}/` : `${basePath}/`;
 }
