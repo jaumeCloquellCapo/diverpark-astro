@@ -1,5 +1,6 @@
 ---
 import ImageGallery from '../../components/ImageGallery.astro';
+import MechanicalBullPromo from '../../components/MechanicalBullPromo.astro';
 import PageLayout from '../../layouts/PageLayout.astro';
 import { Schema } from 'astro-seo-schema';
 import { t } from '../../utils/i18n';
@@ -91,6 +92,8 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
       <ImageGallery images={images} groupByCastle={true} locale={locale} />
     </div>
   </section>
+
+  <MechanicalBullPromo locale={locale} />
 
   <section class="py-20 bg-white border-t border-gray-100">
     <div class="container mx-auto px-4">

@@ -651,5 +651,10 @@
     "general": "Hola! M'interessen els vostres serveis",
     "service": "Hola! M'interessa: {0}",
     "castle": "Hola! M'agradaria llogar: {0}"
+  },
+  "bullPromo": {
+    "title": "Lloguer de toro mecànic a Mallorca",
+    "text": "Qui aguanta més? Duim el toro mecànic a noces, comiats, comunions i festes de poble de tota l'illa, amb el muntatge i el desmuntatge inclosos. També tenim una taula de surf mecànica.",
+    "link": "Veure el toro mecànic"
   }
 }

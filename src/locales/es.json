@@ -640,5 +640,10 @@
     "general": "Hola! Estoy interesado en sus servicios",
     "service": "Hola! Estoy interesado en: {0}",
     "castle": "Hola! Estoy interesado en alquilar: {0}"
+  },
+  "bullPromo": {
+    "title": "Alquiler de toro mecánico en Mallorca",
+    "text": "¿Quién aguanta más? Llevamos el toro mecánico a bodas, despedidas, comuniones y fiestas de pueblo de toda la isla, con el montaje y el desmontaje incluidos. También tenemos una tabla de surf mecánica.",
+    "link": "Ver el toro mecánico"
   }
 }
