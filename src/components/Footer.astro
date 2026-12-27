@@ -1,5 +1,5 @@
 ---
-import { t } from '../utils/i18n';
+import { t, switchLocalePath } from '../utils/i18n';
 
 interface Props {
   locale: string;
@@ -20,25 +20,25 @@ const currentYear = new Date().getFullYear();
       <div>
         <h4 class="text-lg font-bold mb-4 text-white font-display">{t(locale, 'footer.castles')}</h4>
         <ul class="space-y-2.5">
-          <li><a href={`${basePath}/castillos-pequenos`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.smallCastles')}</a></li>
-          <li><a href={`${basePath}/castillos-grandes`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.largeCastles')}</a></li>
-          <li><a href={`${basePath}/castillos-tobogan`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.slideCastles')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/castillos-pequenos')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.smallCastles')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/castillos-grandes')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.largeCastles')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/castillos-tobogan')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.slideCastles')}</a></li>
         </ul>
       </div>
       <div>
         <h4 class="text-lg font-bold mb-4 text-white font-display">{t(locale, 'footer.attractions')}</h4>
         <ul class="space-y-2.5">
-          <li><a href={`${basePath}/fiesta-agua`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.foamParty')}</a></li>
-          <li><a href={`${basePath}/toro-mecanico`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.mechanicalBull')}</a></li>
-          <li><a href={`${basePath}/animaciones`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.animations')}</a></li>
-          <li><a href={`${basePath}/comuniones`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.communions')}</a></li>
-          <li><a href={`${basePath}/cumpleanos`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.birthdays')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/fiesta-agua')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.foamParty')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/toro-mecanico')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.mechanicalBull')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/animaciones')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.animations')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/comuniones')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.communions')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/cumpleanos')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'nav.birthdays')}</a></li>
         </ul>
       </div>
       <div>
         <h4 class="text-lg font-bold mb-4 text-white font-display">{t(locale, 'footer.contact')}</h4>
         <ul class="space-y-2.5">
-          <li><a href={`${basePath}/contacto`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'footer.contactUs')}</a></li>
+          <li><a href={switchLocalePath(basePath, '/contacto')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'footer.contactUs')}</a></li>
           <li><a href={`${basePath}/#sobre-nosotros`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'footer.aboutUs')}</a></li>
         </ul>
       </div>
@@ -57,7 +57,7 @@ const currentYear = new Date().getFullYear();
           </a>
         </div>
         <div class="flex flex-wrap gap-6 justify-center text-sm">
-          <a href={`${basePath}/aviso-legal`} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'footer.legal')}</a>
+          <a href={switchLocalePath(basePath, '/aviso-legal')} class="text-gray-400 hover:text-white transition-colors">{t(locale, 'footer.legal')}</a>
         </div>
       </div>
     </div>

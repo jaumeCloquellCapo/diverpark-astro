@@ -48,8 +48,8 @@ const images = [
 ].map((img) => `/images/castillos-tobogan/${img}`);
 
 const baseUrl = 'https://diverpark.net';
-const pageUrl = `${baseUrl}/en/castillos-tobogan`;
-const homeUrl = `${baseUrl}/en`;
+const pageUrl = `${baseUrl}/en/castillos-tobogan/`;
+const homeUrl = `${baseUrl}/en/`;
 const jsonLdGraph = [
   {
     '@context': 'https://schema.org',
@@ -77,7 +77,7 @@ const schemaItem = { '@context': 'https://schema.org' as const, '@graph': jsonLd
 const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count}', String(images.length));
 ---
 
-<PageLayout title={`${title} | DIVERPARK`} description={description} wrapperClass="bg-white">
+<PageLayout title={`${title} | Diverpark`} description={description} wrapperClass="bg-white">
   <Fragment slot="head">
     <meta property="og:image" content={ogImage} />
     <Schema item={schemaItem as import('schema-dts').Graph} />
@@ -89,7 +89,7 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
             <div class="inline-block mb-6">
               <span class="px-4 py-2 bg-white rounded-full text-sm font-semibold text-green-600 shadow-sm border border-green-100">{t(locale, 'nav.castles')}</span>
             </div>
-            <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight font-display">{t(locale, 'pages.slideCastles.title')}</h1>
+            <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight font-display">{t(locale, 'pages.slideCastles.h1')}</h1>
             <p class="text-xl md:text-2xl text-gray-600 mb-10 leading-relaxed max-w-3xl mx-auto">{t(locale, 'pages.slideCastles.subtitle')}</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href={whatsappHref} target="_blank" rel="noopener noreferrer" class="btn-whatsapp text-lg px-8 py-4 inline-flex items-center gap-3">
@@ -114,7 +114,7 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
             <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4 font-display">{t(locale, 'pages.slideCastles.galleryTitle')}</h2>
             <p class="text-lg text-gray-600">{imagesAvailableText}</p>
           </div>
-          <ImageGallery images={images} alt={description} groupByCastle={true} locale={locale} />
+          <ImageGallery images={images} groupByCastle={true} locale={locale} />
         </div>
       </section>
       <section class="py-20 bg-white border-t border-gray-100">

@@ -1,16 +1,17 @@
 ---
+import ResponsiveImage from './ResponsiveImage.astro';
 import { t } from '../utils/i18n';
 import { groupImagesByCastle, getCastleDisplayName, getWhatsAppLinkForCastle } from '../utils/galleryGroup';
 
 interface Props {
   images: string[];
-  alt?: string;
   groupByCastle?: boolean;
   locale: string;
 }
 
-const { images = [], alt = 'Imagen de castillo hinchable', groupByCastle = true, locale } = Astro.props;
+const { images = [], groupByCastle = true, locale } = Astro.props;
 const grouped = groupImagesByCastle(images, groupByCastle).filter((g) => g.mainImage);
+const imageAlt = (name: string) => t(locale, 'gallery.imageAlt', getCastleDisplayName(name, locale));
 const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\W/g, '').slice(-12) : '') + '-' + Math.random().toString(36).slice(2, 9);
 ---
 
@@ -21,9 +22,10 @@ const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\
         data-group-index={groupIndex}
       >
         <div class="relative rounded-2xl overflow-hidden">
-          <img
+          <ResponsiveImage
             src={group.mainImage}
-            alt={alt}
+            alt={imageAlt(group.name)}
+            sizes="(min-width: 640px) 380px, 100vw"
             width="400"
             height="300"
             loading="lazy"
@@ -39,7 +41,7 @@ const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\
             </div>
           )}
           <div class="absolute bottom-0 left-0 right-0 md:hidden bg-gradient-to-t from-black/80 via-black/60 to-transparent p-4 pt-8">
-            <p class="text-white font-bold text-base mb-2 drop-shadow-lg">{getCastleDisplayName(group.name)}</p>
+            <p class="text-white font-bold text-base mb-2 drop-shadow-lg">{getCastleDisplayName(group.name, locale)}</p>
             {group.count > 1 && (
               <p class="text-white/90 text-xs mb-3">{t(locale, 'gallery.viewImages').replace('{count}', String(group.count))}</p>
             )}
@@ -56,7 +58,7 @@ const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\
           </a>
           <div class="hidden md:flex absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 items-center justify-center">
             <div class="text-white opacity-0 group-hover:opacity-100 transition-opacity text-center px-4">
-              <p class="font-bold text-xl mb-2">{getCastleDisplayName(group.name)}</p>
+              <p class="font-bold text-xl mb-2">{getCastleDisplayName(group.name, locale)}</p>
               {group.count > 1 && <p class="text-sm mb-4">{t(locale, 'gallery.viewImages').replace('{count}', String(group.count))}</p>}
               <a
                 href={getWhatsAppLinkForCastle(group.name)}
@@ -71,7 +73,7 @@ const galleryId = 'gallery-' + (grouped.length ? grouped[0].mainImage.replace(/\
             </div>
           </div>
         </div>
-        <figcaption class="sr-only">{alt} - {group.count > 1 ? t(locale, 'gallery.imagesAvailable').replace('{count}', String(group.count)) : ''}</figcaption>
+        <figcaption class="sr-only">{imageAlt(group.name)}{group.count > 1 && ` - ${t(locale, 'gallery.imagesAvailable').replace('{count}', String(group.count))}`}</figcaption>
       </figure>
   ))}
 

@@ -31,8 +31,8 @@ export default defineConfig({
           en: 'en-US',
         },
       },
-      // lastmod en cada build para que Google use la fecha de actualización
-      lastmod: new Date(),
+      // El aviso legal lleva noindex: no debe aparecer en el sitemap
+      filter: (page) => !page.includes('/aviso-legal'),
     }),
   ],
 });

@@ -1,8 +1,9 @@
 ---
 import ImageGallery from '../components/ImageGallery.astro';
+import ResponsiveImage from '../components/ResponsiveImage.astro';
 import PageLayout from '../layouts/PageLayout.astro';
 import { Schema } from 'astro-seo-schema';
-import { t } from '../utils/i18n';
+import { t, switchLocalePath } from '../utils/i18n';
 
 const locale = Astro.currentLocale ?? 'es';
 const basePath = '';
@@ -27,9 +28,9 @@ const allCastleImages = [
 ];
 
 const baseUrl = 'https://diverpark.net';
-const path = '/colchonetas';
+const path = '/colchonetas/';
 const pageUrl = `${baseUrl}${path}`;
-const homeUrl = baseUrl;
+const homeUrl = `${baseUrl}/`;
 const jsonLdGraph = [
   {
     '@context': 'https://schema.org',
@@ -57,7 +58,7 @@ const schemaItem = { '@context': 'https://schema.org' as const, '@graph': jsonLd
 const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count}', String(allCastleImages.length));
 ---
 
-<PageLayout title={title} description={description} wrapperClass="bg-white">
+<PageLayout title={`${title} | Diverpark`} description={description} wrapperClass="bg-white">
   <Fragment slot="head">
     <meta name="keywords" content={t(locale, 'pages.mats.meta.keywords')} />
     <meta property="og:image" content={ogImage} />
@@ -70,7 +71,7 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
         <div class="inline-block mb-6">
           <span class="px-4 py-2 bg-white rounded-full text-sm font-semibold text-yellow-700 shadow-sm border border-yellow-100">{t(locale, 'nav.services')}</span>
         </div>
-        <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight font-display">{t(locale, 'pages.mats.title')}</h1>
+        <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight font-display">{t(locale, 'pages.mats.h1')}</h1>
         <p class="text-xl md:text-2xl text-gray-600 mb-10 leading-relaxed max-w-3xl mx-auto">{t(locale, 'pages.mats.subtitle')}</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <a href={whatsappHref} target="_blank" rel="noopener noreferrer" class="btn-whatsapp text-lg px-8 py-4 inline-flex items-center gap-3">
@@ -99,9 +100,9 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           {castleCards.map((card) => (
-            <a href={basePath + card.path} class="group block rounded-2xl border-2 border-gray-100 hover:border-orange-300 bg-white overflow-hidden hover:shadow-lg transition-all duration-300">
+            <a href={switchLocalePath(basePath, card.path)} class="group block rounded-2xl border-2 border-gray-100 hover:border-orange-300 bg-white overflow-hidden hover:shadow-lg transition-all duration-300">
               <div class="relative h-40">
-                <img src={card.image} alt={t(locale, card.titleKey)} width="600" height="400" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <ResponsiveImage src={card.image} sizes="(min-width: 1024px) 280px, (min-width: 768px) 50vw, 100vw" alt={t(locale, card.titleKey)} width="600" height="400" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent"></div>
                 <div class="absolute top-3 right-3 text-4xl">{card.icon}</div>
               </div>
@@ -116,7 +117,7 @@ const imagesAvailableText = t(locale, 'gallery.imagesAvailable').replace('{count
           <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">{t(locale, 'pages.mats.fullGalleryTitle')}</h3>
           <p class="text-gray-600">{imagesAvailableText}</p>
         </div>
-        <ImageGallery images={allCastleImages} alt={t(locale, 'pages.mats.castlesGalleryAlt')} groupByCastle={true} locale={locale} />
+        <ImageGallery images={allCastleImages} groupByCastle={true} locale={locale} />
       </div>
     </div>
   </section>

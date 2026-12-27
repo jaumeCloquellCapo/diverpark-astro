@@ -123,6 +123,7 @@
     },
     "waterParty": {
       "title": "Festa d'Aigua",
+      "h1": "Lloguer de Festa d'Aigua i Escuma a Mallorca",
       "subtitle": "La diversió més refrescant per als teus esdeveniments a Mallorca",
       "intro": "A DiverPark oferim festes d'aigua a Mallorca per a tot tipus d'esdeveniments: comunions, festes d'ajuntament, festes infantils i celebracions especials. Les nostres atraccions aquàtiques són perfectes per refrescar-se i gaudir al màxim als dies calorosos d'estiu a Mallorca.",
       "galleryTitle": "Les Nostres Atraccions d'Aigua",
@@ -155,22 +156,24 @@
         "item4": "Ideal per a esdeveniments a l'aire lliure"
       },
       "meta": {
-        "title": "Festa d'Aigua i Castells Aquàtics a Mallorca | Tatamis, Catapulta, Canó d'Espuma i Castells",
+        "title": "Festa d'Aigua i Escuma a Mallorca",
         "description": "Festa d'aigua i castells aquàtics a Mallorca per a comunions, festes d'ajuntament i festes infantils. Lloguer de tatamis, catapulta d'aigua, canó d'espuma i castells inflables aquàtics."
       }
     },
     "animations": {
       "title": "Animacions Infantils",
+      "h1": "Animacions Infantils a Mallorca",
       "subtitle": "Entreteniment professional per als teus esdeveniments a Mallorca",
       "intro": "A DiverPark comptem amb els millors animadors i artistes per als teus esdeveniments a Mallorca. Mags, pallassos, espectacles musicals i molt més per a comunions, festes d'ajuntament i celebracions especials.",
       "galleryTitle": "Els Nostres Artistes",
       "meta": {
-        "title": "Animacions Infantils a Mallorca | Mags i Espectacles",
+        "title": "Animacions Infantils i Mags a Mallorca",
         "description": "Animacions infantils professionals a Mallorca per a comunions, festes d'ajuntament i festes. Mags, pallassos i espectacles."
       }
     },
     "mats": {
       "title": "Matalassos Inflables",
+      "h1": "Lloguer de Matalassos Inflables a Mallorca",
       "subtitle": "Diversió segura per a festes i esdeveniments",
       "intro": "Lloguer de matalassos inflables a Mallorca per a festes infantils, esdeveniments i celebracions. Una opció divertida i segura per completar el teu esdeveniment amb Diverpark.",
       "castlesSectionTitle": "Els nostres castells inflables",
@@ -180,48 +183,52 @@
       "ctaTitle": "Vols matalassos inflables per al teu esdeveniment?",
       "ctaDescription": "Escriu-nos per WhatsApp i t'informem de disponibilitat, muntatge i opcions segons la teva festa.",
       "meta": {
-        "title": "Lloguer de Matalassos Inflables a Mallorca | Colchoneta per a Festes | Diverpark",
+        "title": "Lloguer de Matalassos Inflables a Mallorca",
         "description": "Lloguer de matalassos inflables a Mallorca. Colchoneta per a festes infantils, esdeveniments i comunions. Castells inflables. Muntatge professional i diversió segura amb Diverpark.",
         "keywords": "matalassos inflables mallorca, lloguer matalassos mallorca, colchoneta mallorca, colchoneta festes, castells inflables mallorca, matalassos hinchables"
       }
     },
     "smallCastles": {
       "title": "Castells Inflables Petits",
+      "h1": "Lloguer de Castells Inflables Petits a Mallorca",
       "subtitle": "Perfectes per als més petits de la casa",
       "intro": "Els nostres castells inflables petits són ideals per a festes infantils, comunions i esdeveniments on els protagonistes són els més petits. Segurs, divertits i perfectes per a espais reduïts.",
       "galleryTitle": "Els Nostres Castells Petits",
       "meta": {
-        "title": "Castells Inflables Petits a Mallorca | Lloguer per a Festes",
+        "title": "Lloguer de Castells Inflables Petits a Mallorca",
         "description": "Lloguer de castells inflables petits a Mallorca per a festes infantils, comunions i esdeveniments. Perfectes per als més petits."
       }
     },
     "largeCastles": {
       "title": "Castells Inflables Grans",
+      "h1": "Lloguer de Castells Inflables Grans a Mallorca",
       "subtitle": "Diversió a lo gran per als teus esdeveniments",
       "intro": "Els nostres castells inflables grans són perfectes per a festes d'ajuntament, comunions i grans esdeveniments. Major diversió, major capacitat i màxima seguretat.",
       "galleryTitle": "Els Nostres Castells Grans",
       "meta": {
-        "title": "Castells Inflables Grans a Mallorca | Lloguer per a Esdeveniments",
+        "title": "Lloguer de Castells Inflables Grans a Mallorca",
         "description": "Lloguer de castells inflables grans a Mallorca per a festes d'ajuntament, comunions i grans esdeveniments."
       }
     },
     "waterCastles": {
       "title": "Castells Inflables Aquàtics",
+      "h1": "Lloguer de Castells Inflables Aquàtics a Mallorca",
       "subtitle": "Diversió refrescant per a l'estiu",
       "intro": "Els nostres castells inflables aquàtics són perfectes per als dies calorosos d'estiu a Mallorca. Ideals per a comunions, festes d'ajuntament i esdeveniments a l'aire lliure.",
       "galleryTitle": "Els Nostres Castells Aquàtics",
       "meta": {
-        "title": "Castells Inflables Aquàtics a Mallorca | Lloguer per a Festes",
+        "title": "Lloguer de Castells Aquàtics a Mallorca",
         "description": "Lloguer de castells inflables aquàtics a Mallorca per a festes d'estiu, comunions i esdeveniments a l'aire lliure."
       }
     },
     "slideCastles": {
       "title": "Castells Inflables amb Tobogan",
+      "h1": "Lloguer de Castells Inflables amb Tobogan a Mallorca",
       "subtitle": "Emoció i adrenalina garantides",
       "intro": "Els nostres castells inflables amb tobogan combinen diversió i emoció. Perfectes per a comunions, festes d'ajuntament i tot tipus d'esdeveniments a Mallorca.",
       "galleryTitle": "Els Nostres Castells amb Tobogan",
       "meta": {
-        "title": "Castells Inflables amb Tobogan a Mallorca | Lloguer",
+        "title": "Lloguer de Castells amb Tobogan a Mallorca",
         "description": "Lloguer de castells inflables amb tobogan a Mallorca per a comunions, festes d'ajuntament i esdeveniments."
       },
       "ctaTitle": "Preparat per reservar?",
@@ -232,13 +239,14 @@
     },
     "mechanicalBull": {
       "title": "Lloguer de Toro Mecànic Mallorca",
+      "h1": "Lloguer de Toro Mecànic a Mallorca",
       "subtitle": "L'atracció estrella per a festes i esdeveniments",
       "intro": "Cerques el millor lloguer de toro mecànic a Mallorca? El nostre toro mecànic és l'atracció perfecta per afegir emoció i diversió als teus esdeveniments. Ideal per a comunions, noces, festes d'ajuntament, comiats i tot tipus de celebracions. Diversió i adrenalina garantides al millor preu!",
       "galleryTitle": "El Nostre Toro Mecànic",
       "mechanicalBullGalleryTitle": "Toro Mecànic",
       "surfBoardGalleryTitle": "Taula de Surf",
       "meta": {
-        "title": "Lloguer de Toro Mecànic Mallorca | Diverpark",
+        "title": "Lloguer de Toro Mecànic a Mallorca",
         "description": "Lloguer de toro mecànic a Mallorca al millor preu. Diversió assegurada per a festes, comunions i esdeveniments. Reserva ara el teu toro mecànic!"
       }
     },
@@ -248,7 +256,7 @@
       "intro": "A DiverPark oferim el servei més complet per a comunions a Mallorca: castells inflables, festes d'aigua i animacions infantils. Tot el necessari perquè la comunió del teu fill sigui inoblidable.",
       "galleryTitle": "Comunions amb DiverPark",
       "meta": {
-        "title": "Comunions a Mallorca | Castells Inflables i Animacions",
+        "title": "Castells Inflables per a Comunions a Mallorca",
         "description": "Servei complet per a comunions a Mallorca. Castells inflables, festes d'aigua i animacions infantils."
       }
     },
@@ -258,7 +266,7 @@
       "intro": "Cerques festes d'aniversari per a nens i nenes a Mallorca? A DiverPark oferim castells inflables petits i castells amb tobogan ideals per a aniversaris de nens i nenes petits i d'edat mitjana. Fes que la festa del teu fill o filla sigui inoblidable amb els nostres castells: muntatge professional, seguretat garantida i els millors preus a Palma i tota l'illa.",
       "galleryTitle": "Castells per a Festes d'Aniversari",
       "meta": {
-        "title": "Festes d'Aniversari per a Nens i Nenes a Mallorca | Castells Inflables | Diverpark",
+        "title": "Festes d'Aniversari Infantils a Mallorca",
         "description": "Lloguer de castells inflables per a festes d'aniversari de nens i nenes a Mallorca. Castells petits i amb tobogan per a aniversaris. Festes per a nens i nenes petits i d'edat mitjana a Palma i tota l'illa. Pressupost sense compromís."
       }
     },
@@ -317,14 +325,14 @@
         "description": "Ens desplacem a qualsevol punt de l'illa per al teu esdeveniment"
       },
       "meta": {
-        "title": "Sobre Nosaltres - DIVERPARK | Castells Inflables Mallorca",
+        "title": "Sobre Nosaltres",
         "description": "Més de 15 anys oferint lloguer de castells inflables a Mallorca. Serietat, professionalitat i seguretat garantida. Ens desplacem a tota l'illa."
       }
     },
     "contactPage": {
       "title": "Contacte",
       "meta": {
-        "title": "Contacte - DIVERPARK | Castells Inflables Mallorca",
+        "title": "Contacte i Pressupost",
         "description": "Contacta amb DiverPark per reservar castells inflables, toro mecànic o animacions a Mallorca. Pressupost sense compromís."
       }
     }
@@ -428,7 +436,8 @@
     "imagesOfCastle": "{count} imatges d'aquest castell",
     "reserve": "Reservar",
     "viewImages": "Veure {count} imatges",
-    "imagesAvailable": "{count} imatges disponibles"
+    "imagesAvailable": "{count} imatges disponibles",
+    "imageAlt": "{0} a Mallorca - Diverpark"
   },
   "cookieBanner": {
     "message": "Utilitzem cookies pròpies i de tercers per millorar els nostres serveis. Si continua navegant, considerem que n'accepta l'ús.",
@@ -439,7 +448,7 @@
   "legal": {
     "title": "Avís Legal",
     "intro": "La utilització dels serveis i/o continguts del lloc web per part de l'usuari comporta la seva adhesió i acceptació expressa a totes les Condicions Generals d'Ús en la versió publicada en el present lloc web, així com a la política de protecció de dades.",
-    "metaTitle": "Avís Legal - DIVERPARK",
+    "metaTitle": "Avís Legal",
     "metaDescription": "Avís legal de DIVERPARK - Lloguer de castells inflables a Mallorca",
     "identificationTitle": "Identificació",
     "identificationText": "En compliment de la Llei 34/2002, d'11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic, us informem que:",
